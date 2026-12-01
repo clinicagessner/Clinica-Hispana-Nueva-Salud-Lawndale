@@ -158,6 +158,7 @@ El ejercicio ayuda a controlar el azúcar en la sangre:
 - No deje de tomarlos sin consultar
 - Informe a su médico sobre efectos secundarios
 - Mantenga un registro de sus medicamentos
+- Puede surtir sus recetas en nuestra [farmacia](/services/farmacia)
 
 ## Complicaciones de la Diabetes No Controlada
 

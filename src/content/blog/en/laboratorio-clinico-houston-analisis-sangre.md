@@ -67,8 +67,8 @@ Includes everything above plus:
 
 ### Other Tests
 - Urinalysis
-- Pregnancy tests
-- STI testing
+- [Pregnancy tests](/services/prueba-embarazo)
+- [STI testing](/services/enfermedades-transmision-sexual)
 - Vitamin D
 - Iron and ferritin
 

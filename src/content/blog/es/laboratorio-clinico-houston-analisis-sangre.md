@@ -68,8 +68,8 @@ Incluye todo lo anterior más:
 
 ### Otras Pruebas
 - Análisis de orina
-- Pruebas de embarazo
-- Pruebas de ETS
+- [Pruebas de embarazo](/services/prueba-embarazo)
+- [Pruebas de ETS](/services/enfermedades-transmision-sexual)
 - Vitamina D
 - Hierro y ferritina
 

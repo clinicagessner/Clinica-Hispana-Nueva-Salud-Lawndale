@@ -158,6 +158,7 @@ Exercise helps control blood sugar:
 - Don't stop without consulting your doctor
 - Report side effects to your physician
 - Keep a record of your medications
+- You can fill your prescriptions at our [pharmacy](/services/farmacia)
 
 ## Complications of Uncontrolled Diabetes
 
