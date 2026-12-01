@@ -34,27 +34,47 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
 - [ ] https://www.nuevasaludlawndale.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
 
+## Tanda 80 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-12-01
+
+## Tanda 81 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+
+## Tanda 82 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-01
+- [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-01
+
 ## Tanda 77
 
-- [ ] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-09-10 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-09-27 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
 
 ## Tanda 78
 
-- [ ] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-09-10 · desconocida · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-10-23 · desconocida · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
