@@ -49,6 +49,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   instagram: "https://www.instagram.com/nuevasaludlawndale/",
   youtube: "https://www.youtube.com/@NuevaSaludLawndale",
   twitter: "https://x.com/NSLawndale",
+  tiktok: "https://www.tiktok.com/@nuevasaludlawndale",
 };
 
 // Datos de reviews de respaldo (fallback si Google Places API falla en build).
