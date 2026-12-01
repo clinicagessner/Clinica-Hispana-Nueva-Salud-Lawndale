@@ -49,6 +49,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   instagram: "https://www.instagram.com/nuevasaludlawndale/",
   youtube: "https://www.youtube.com/@NuevaSaludLawndale",
   twitter: "https://x.com/NSLawndale",
+  yelp: "https://www.yelp.com/biz/cl%C3%ADnica-hispana-nueva-salud-lawndale-houston-2",
   tiktok: "https://www.tiktok.com/@nuevasaludlawndale",
 };
 
