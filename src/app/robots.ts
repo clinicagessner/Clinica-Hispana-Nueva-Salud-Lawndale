@@ -7,7 +7,8 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/admin/"],
+        // /*?_rsc= = precargas internas de Next.js: Google gastaba ahí el rastreo y no llegaba a los servicios
+        disallow: ["/api/", "/admin/", "/*?_rsc="],
       },
       {
         userAgent: [
@@ -29,7 +30,8 @@ export default function robots(): MetadataRoute.Robots {
           "Meta-ExternalFetcher",
         ],
         allow: "/",
-        disallow: ["/api/", "/admin/"],
+        // /*?_rsc= = precargas internas de Next.js: Google gastaba ahí el rastreo y no llegaba a los servicios
+        disallow: ["/api/", "/admin/", "/*?_rsc="],
       },
       {
         userAgent: ["CCBot"],
