@@ -52,6 +52,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   yelp: "https://www.yelp.com/biz/cl%C3%ADnica-hispana-nueva-salud-lawndale-houston-2",
   tiktok: "https://www.tiktok.com/@nuevasaludlawndale",
   pinterest: "https://www.pinterest.com/nuevasaludlawndale/",
+  nextdoor: "https://nextdoor.com/page/clinica-hispana-nueva-salud-lawndale-houston-tx/",
 };
 
 // Datos de reviews de respaldo (fallback si Google Places API falla en build).

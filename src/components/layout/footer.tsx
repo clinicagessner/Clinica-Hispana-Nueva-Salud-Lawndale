@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
-import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, House } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import {
   SITE_CONFIG,
@@ -169,6 +169,18 @@ export async function Footer() {
                   className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <PinterestIcon className="size-4" />
+                </a>
+              )}
+              {/* Nextdoor usa la casa (decisión de Randy, 23-nov). */}
+              {SOCIAL_LINKS.nextdoor && (
+                <a
+                  href={SOCIAL_LINKS.nextdoor}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Nextdoor de Clínica Hispana Nueva Salud Lawndale"
+                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                >
+                  <House className="size-4" aria-hidden="true" />
                 </a>
               )}
             </div>
