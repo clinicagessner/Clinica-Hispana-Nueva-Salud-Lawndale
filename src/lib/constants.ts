@@ -51,6 +51,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   twitter: "https://x.com/NSLawndale",
   yelp: "https://www.yelp.com/biz/cl%C3%ADnica-hispana-nueva-salud-lawndale-houston-2",
   tiktok: "https://www.tiktok.com/@nuevasaludlawndale",
+  pinterest: "https://www.pinterest.com/nuevasaludlawndale/",
 };
 
 // Datos de reviews de respaldo (fallback si Google Places API falla en build).

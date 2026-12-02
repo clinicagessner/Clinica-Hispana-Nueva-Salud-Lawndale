@@ -139,6 +139,7 @@ export async function JsonLdMedicalClinic({ withRating = false }: { withRating?:
           SOCIAL_LINKS.twitter,
           SOCIAL_LINKS.tiktok,
           SOCIAL_LINKS.yelp,
+          SOCIAL_LINKS.pinterest,
           CONTACT_INFO.googleMapsUrl,
         ].filter(Boolean),
         areaServed: {
