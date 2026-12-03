@@ -55,23 +55,32 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-01
 - [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-01
 
-## Tanda 85 — cambios del 2026-12-02 (posts de laboratorio y diabetes enlazados desde embarazo, ETS y farmacia)  📨 ENVIADA 03/12/2026
+## Tanda 85 — cambios del 2026-12-02 (posts de laboratorio y diabetes enlazados desde embarazo, ETS y farmacia)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/blog/hormigueo-pies-vista-borrosa-azucar-alta  — cambiada 2026-12-03 (post del blog semanal)
-- [ ] https://www.nuevasaludlawndale.com/en/blog/hormigueo-pies-vista-borrosa-azucar-alta  — cambiada 2026-12-03 (post del blog semanal)
-- [ ] https://www.nuevasaludlawndale.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-02
-- [ ] https://www.nuevasaludlawndale.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-02
-- [ ] https://www.nuevasaludlawndale.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-02
-- [ ] https://www.nuevasaludlawndale.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-02
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-02
-- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
-- [ ] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/blog/hormigueo-pies-vista-borrosa-azucar-alta  — cambiada 2026-12-03 (post del blog semanal)
+- [x] https://www.nuevasaludlawndale.com/en/blog/hormigueo-pies-vista-borrosa-azucar-alta  — cambiada 2026-12-03 (post del blog semanal)
+- [x] https://www.nuevasaludlawndale.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
+- [x] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-02
 
 ## Tanda 88 — cambios del 2026-12-03 (devueltas de la tanda de hoy por el post del blog semanal)
 
 - [ ] https://www.nuevasaludlawndale.com  — cambiada 2026-12-03
 - [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-03
+
+## Tanda 89 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
+
+- [ ] https://www.nuevasaludlawndale.com/en/blog/hormigueo-pies-vista-borrosa-azucar-alta  — cambiada 2026-12-04
+- [ ] https://www.nuevasaludlawndale.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-04
+- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
+- [ ] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-04
+- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-04
+- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
 
 ## Tanda 86
 
@@ -144,6 +153,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-11-26 | 10 | Tanda 60 |
 | 2026-11-29 | 10 | Tanda 76 |
 | 2026-12-01 | 10 | Tanda 61 |
+| 2026-12-03 | 10 | Tanda 85 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
