@@ -9,33 +9,17 @@ Acceso directo (la cuenta está en el índice `/u/2/` de este Chrome):
 Proceso: **Inspección de URLs** → pegar la URL → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 52 de 108 URLs del sitemap indexadas · 56 sin indexar (27 desconocida · 24 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 52 de 108 URLs del sitemap indexadas · 56 sin indexar (27 desconocida · 24 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 15 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 19 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
+14 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 70 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
-
-- [x] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.nuevasaludlawndale.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
-- [x] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-01
-- [x] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
-- [x] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-12-01
-- [x] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-12-01
-- [x] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-01
-- [x] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-01
-- [x] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-01
-- [x] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-01
-
-## Tanda 80 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+## Tanda 80 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 05/12/2026
 
 - [ ] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
 - [ ] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-12-01
-
-## Tanda 81 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
-
 - [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-12-01
 - [ ] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-12-01
 - [ ] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-12-01
@@ -44,6 +28,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-12-01
 - [ ] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-01
 - [ ] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-12-01
+
+## Tanda 81 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
 - [ ] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-01
 - [ ] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-12-01
 
@@ -79,17 +66,24 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
 
 ## Tanda 91
 
+- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-heces  — cambiada 2026-09-27 · desconocida · pedida 2026-11-17 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/extraccion-implantes  — cambiada 2026-09-10 · desconocida · pedida 2026-11-17 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/infecciones-urinarias  — cambiada 2026-10-25 · descubierta sin indexar · pedida 2026-11-11 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/suturas-heridas  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-17 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/unas-encarnadas  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
+
+## Tanda 92
+
 - [ ] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
@@ -603,6 +597,19 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 - [x] https://www.nuevasaludlawndale.com/services/examenes-inmigracion  — cambiada 2026-11-27
 - [x] https://www.nuevasaludlawndale.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
 - [x] https://www.nuevasaludlawndale.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+
+## Tanda 70 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.nuevasaludlawndale.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-01
 
 ## Tanda 76 — cambios del 2026-11-28 (análisis diario: post sin seguro (bajo costo) y reseñas de respaldo 151 (global))  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
 
