@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 81 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 08/12/2026
+## Tanda 81 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-01
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-12-01
-- [ ] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-12-01
-- [ ] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-12-01
-- [ ] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-01
-- [ ] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-01
-- [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-01
-- [ ] https://www.nuevasaludlawndale.com  — cambiada 2026-12-03
-- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-03
-- [ ] https://www.nuevasaludlawndale.com/en/blog/hormigueo-pies-vista-borrosa-azucar-alta  — cambiada 2026-12-04
+- [x] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-01
+- [x] https://www.nuevasaludlawndale.com  — cambiada 2026-12-03
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-03
+- [x] https://www.nuevasaludlawndale.com/en/blog/hormigueo-pies-vista-borrosa-azucar-alta  — cambiada 2026-12-04
 
 ## Tanda 89 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
 
@@ -120,6 +120,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-03 | 10 | Tanda 85 |
 | 2026-12-04 | 10 | Tanda 70 |
 | 2026-12-06 | 10 | Tanda 80 |
+| 2026-12-08 | 10 | Tanda 81 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
