@@ -16,18 +16,25 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 28 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 89 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)  📨 ENVIADA 09/12/2026
+## Tanda 93 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)
 
-- [ ] https://www.nuevasaludlawndale.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-04
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
-- [ ] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-04
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-04
-- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
-- [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-11-18 · rastreada 2026-09-03 · rastreada sin indexar · pedida 2026-11-19 · 13 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-09-10 · desconocida · pedida 2026-11-17 · 1 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-12-10
+- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-10
+- [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-12-10
+- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-10
+
+## Tanda 89 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-04
+- [x] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
+- [x] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-04
+- [x] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-04
+- [x] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
+- [x] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-11-18 · desconocida · pedida 2026-11-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-11-18 · rastreada 2026-09-03 · rastreada sin indexar · pedida 2026-11-19 · 13 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-09-10 · desconocida · pedida 2026-11-17 · 1 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
 
 ## Tanda 90
 
@@ -108,6 +115,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-04 | 10 | Tanda 70 |
 | 2026-12-06 | 10 | Tanda 80 |
 | 2026-12-08 | 10 | Tanda 81 |
+| 2026-12-09 | 10 | Tanda 89 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
