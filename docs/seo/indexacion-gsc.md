@@ -16,12 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 28 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 93 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)
+## Tanda 93 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)  📨 ENVIADA 10/12/2026
 
 - [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-12-10
 - [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-10
 - [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-12-10
 - [ ] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-10
+- [ ] https://www.nuevasaludlawndale.com/en/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 
 ## Tanda 89 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
 
@@ -36,17 +42,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-09-10 · desconocida · pedida 2026-11-17 · 1 impr.
 - [x] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
 
-## Tanda 90
-
-- [ ] https://www.nuevasaludlawndale.com/en/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
-
 ## Tanda 91
 
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
