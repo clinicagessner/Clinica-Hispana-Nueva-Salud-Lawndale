@@ -18,6 +18,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 93 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)  📨 ENVIADA 10/12/2026
 
+- [ ] https://www.nuevasaludlawndale.com/blog/presion-alta-frio-invierno-como-vigilarla  — cambiada 2026-12-10 (post nuevo del blog semanal)
+- [ ] https://www.nuevasaludlawndale.com/en/blog/presion-alta-frio-invierno-como-vigilarla  — cambiada 2026-12-10 (post nuevo del blog semanal)
 - [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-12-10
 - [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-10
 - [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-12-10
@@ -26,8 +28,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+
+## Tanda 94 — cambios del 2026-12-10 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-12-10
+- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-10
 
 ## Tanda 89 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
 
