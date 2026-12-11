@@ -1,5 +1,6 @@
 import { setRequestLocale } from "next-intl/server";
 import { getGooglePlaceData } from "@/lib/google-places";
+import { GOOGLE_REVIEWS_DATA } from "@/lib/constants";
 import { Hero } from "@/components/sections/hero";
 import { AboutClinic } from "@/components/sections/about-clinic";
 import { Services } from "@/components/sections/services";
@@ -25,7 +26,10 @@ export default async function HomePage({ params }: Props) {
 
   return (
     <>
-      <Hero rating={placeData?.rating} totalReviews={placeData?.totalReviews} />
+      <Hero
+        rating={placeData?.rating ?? GOOGLE_REVIEWS_DATA.averageRating}
+        totalReviews={placeData?.totalReviews ?? GOOGLE_REVIEWS_DATA.totalReviews}
+      />
       <AboutClinic />
       <Promotions locale={locale} />
       <Services />

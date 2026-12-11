@@ -3,7 +3,7 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { ArrowLeft, Tag, Question } from "@phosphor-icons/react/dist/ssr";
 import { ArrowRight } from "lucide-react";
-import { SITE_CONFIG, CONTACT_INFO, PROMOTIONS } from "@/lib/constants";
+import { SITE_CONFIG, CONTACT_INFO, PROMOTIONS, GOOGLE_REVIEWS_DATA } from "@/lib/constants";
 import { getGooglePlaceData } from "@/lib/google-places";
 import { StarRating } from "@/components/shared/star-rating";
 import { ContactForm } from "@/components/forms/contact-form";
@@ -124,8 +124,8 @@ export default async function PromocionesPage({ params }: Props) {
   const c = COPY[locale as "es" | "en"] ?? COPY.es;
   const localePath = locale === "en" ? "/en" : "";
   const placeData = await getGooglePlaceData();
-  const rating = placeData?.rating ?? 0;
-  const totalReviews = placeData?.totalReviews ?? 0;
+  const rating = placeData?.rating ?? GOOGLE_REVIEWS_DATA.averageRating;
+  const totalReviews = placeData?.totalReviews ?? GOOGLE_REVIEWS_DATA.totalReviews;
   const hasReviews = totalReviews > 0;
 
   const breadcrumbs = c.breadcrumbs.map((b) => ({
