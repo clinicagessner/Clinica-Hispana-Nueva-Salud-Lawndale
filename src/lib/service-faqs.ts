@@ -176,13 +176,13 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       { question: "¿Cuánto tarda el resultado de la prueba de estreptococo?", answer: "Entre 5 y 10 minutos. Si es positivo, el equipo médico te receta en la misma visita y enviamos la receta electrónica a tu farmacia." },
       { question: "¿Cuándo puedo volver a la escuela o al trabajo?", answer: "Después de 24 horas de antibiótico y sin fiebre ya no contagias." },
       { question: "¿Los adultos también pueden tener estreptococo?", answer: "Sí, aunque es más frecuente entre 5 y 15 años. En adultos con dolor de garganta fuerte, fiebre y sin tos también hacemos la prueba." },
-      { question: "¿Hacen la prueba de estreptococo a niños?", answer: "Sí. En Lawndale la hacemos tanto a niños como a adultos, sin cita, cualquier día de la semana entre las 9 AM y las 9 PM. Si es menor de 18 años, que venga con su padre, madre o tutor." },
+      { question: "¿Hacen la prueba de estreptococo a niños?", answer: "Sí. En Lawndale se la hacemos igual a un niño que a un adulto, y no hace falta pedir cita. Si es menor de 18 años, que venga con su padre, madre o tutor." },
     ],
     faqsEn: [
       { question: "How long does the strep test take?", answer: "Between 5 and 10 minutes. If positive, the medical team prescribes at the same visit and we send the e-prescription to your pharmacy." },
       { question: "When can I go back to school or work?", answer: "After 24 hours of antibiotics and with no fever you are no longer contagious." },
       { question: "Can adults get strep throat too?", answer: "Yes, although it is most common between ages 5 and 15. We also test adults with a severe sore throat, fever and no cough." },
-      { question: "Do you do the strep test on children?", answer: "Yes. At Lawndale we test children as well as adults, walk-in, any day of the week between 9 AM and 9 PM. If the patient is under 18, a parent or guardian needs to be with them." },
+      { question: "Do you do the strep test on children?", answer: "Yes. At Lawndale a child gets the same rapid test as a grown-up, and you do not have to book ahead. If the patient is under 18, a parent or guardian needs to be with them." },
     ],
   },
   "prueba-tuberculosis": {
