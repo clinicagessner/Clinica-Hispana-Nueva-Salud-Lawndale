@@ -167,7 +167,7 @@ export default async function ServicePage({ params }: Props) {
     <>
       <main className="min-h-screen bg-background">
         {/* Hero Section */}
-        <section className="relative pt-28 pb-12 md:pt-32 md:pb-16 overflow-hidden">
+        <section className="relative pt-6 pb-10 sm:pt-28 sm:pb-12 md:pt-32 md:pb-16 overflow-hidden">
           <div className="absolute inset-0">
             <Image
               src={service.image}
@@ -185,7 +185,7 @@ export default async function ServicePage({ params }: Props) {
             {/* Back Link */}
             <Link
               href={`${localePath}/services`}
-              className="inline-flex items-center gap-2 text-white/80 hover:text-white mb-6 transition-colors"
+              className="inline-flex min-h-11 items-center gap-2 text-white/80 hover:text-white mb-2 sm:mb-6 transition-colors"
             >
               <ArrowLeft className="size-4" weight="bold" />
               {t("backToServices")}
@@ -320,17 +320,17 @@ export default async function ServicePage({ params }: Props) {
                     <AccordionItem
                       key={index}
                       value={`faq-${index}`}
-                      className="group bg-white border border-slate-100 rounded-2xl px-6 shadow-sm hover:shadow-md hover:border-blue-primary/20 transition-all duration-300 data-[state=open]:border-blue-primary/30 data-[state=open]:shadow-md"
+                      className="group bg-white border border-slate-100 rounded-2xl px-4 sm:px-6 shadow-sm hover:shadow-md hover:border-blue-primary/20 transition-all duration-300 data-[state=open]:border-blue-primary/30 data-[state=open]:shadow-md"
                     >
                       <AccordionTrigger className="text-left font-semibold text-slate-dark hover:text-blue-primary hover:no-underline py-5 data-[state=open]:text-blue-primary">
                         <span className="flex items-center gap-4">
-                          <span className="flex items-center justify-center size-8 rounded-lg bg-cyan-bg text-blue-primary text-sm font-bold group-data-[state=open]:bg-blue-primary group-data-[state=open]:text-white transition-colors">
+                          <span className="hidden sm:flex items-center justify-center size-8 rounded-lg bg-cyan-bg text-blue-primary text-sm font-bold group-data-[state=open]:bg-blue-primary group-data-[state=open]:text-white transition-colors">
                             {String(index + 1).padStart(2, "0")}
                           </span>
                           <span className="flex-1">{faq.question}</span>
                         </span>
                       </AccordionTrigger>
-                      <AccordionContent className="text-muted-foreground pb-5 pl-12 leading-relaxed">
+                      <AccordionContent className="text-muted-foreground pb-5 sm:pl-12 leading-relaxed">
                         {faq.answer}
                       </AccordionContent>
                     </AccordionItem>
