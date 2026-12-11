@@ -119,7 +119,7 @@ export function Hero({
           </p>
 
           {/* CTAs */}
-          <div className="animate-hero-cta flex flex-col sm:flex-row gap-3 justify-center mb-10">
+          <div data-hero-cta className="animate-hero-cta flex flex-col sm:flex-row gap-3 justify-center mb-10">
             <Button asChild variant="accent" size="xl">
               <a
                 href={`tel:${CONTACT_INFO.phone}`}

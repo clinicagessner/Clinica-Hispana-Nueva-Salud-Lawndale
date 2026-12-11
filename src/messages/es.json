@@ -210,7 +210,11 @@
     "bookAppointment": "Agendar Cita",
     "learnMore": "Más Información",
     "contactUs": "Contáctenos",
-    "viewServices": "Ver Servicios"
+    "viewServices": "Ver Servicios",
+    "quickActions": "Acciones rápidas",
+    "callShort": "Llamar",
+    "whatsappShort": "WhatsApp",
+    "directionsShort": "Cómo llegar"
   },
   "accessibility": {
     "skipToContent": "Saltar al contenido",

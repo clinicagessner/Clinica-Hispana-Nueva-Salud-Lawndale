@@ -29,7 +29,8 @@ export function ScrollToTop() {
   return (
     <div
       className={cn(
-        "fixed bottom-6 left-6 z-40 transition-all duration-300",
+        // Solo md+: en móvil tapaba texto y la barra de contacto ya ocupa el borde inferior.
+        "fixed bottom-6 left-6 z-40 hidden transition-all duration-300 md:block",
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10 pointer-events-none"
       )}
     >

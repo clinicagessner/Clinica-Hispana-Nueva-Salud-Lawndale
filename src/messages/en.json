@@ -210,7 +210,11 @@
     "bookAppointment": "Book Appointment",
     "learnMore": "Learn More",
     "contactUs": "Contact Us",
-    "viewServices": "View Services"
+    "viewServices": "View Services",
+    "quickActions": "Quick actions",
+    "callShort": "Call",
+    "whatsappShort": "WhatsApp",
+    "directionsShort": "Directions"
   },
   "accessibility": {
     "skipToContent": "Skip to content",
