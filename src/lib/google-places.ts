@@ -34,72 +34,67 @@ interface NewPlaceDetailsResponse {
   }>;
 }
 
-async function fetchGooglePlaceDetails(): Promise<GooglePlaceData | null> {
+// Lanza si Places falla: unstable_cache no guarda una promesa rechazada, así
+// que un fallo no queda en caché una semana y la siguiente petición reintenta.
+async function fetchGooglePlaceDetails(): Promise<GooglePlaceData> {
   const apiKey = process.env.GOOGLE_PLACES_API_KEY;
   const placeId = process.env.GOOGLE_PLACE_ID;
 
   if (!apiKey || !placeId) {
-    console.warn("Google Places API key or Place ID not configured");
-    return null;
+    throw new Error("Google Places API key or Place ID not configured");
   }
 
-  try {
-    // Places API (New): GET /v1/places/{placeId} with header field mask.
-    const url = `https://places.googleapis.com/v1/places/${encodeURIComponent(
-      placeId
-    )}?languageCode=es`;
+  // Places API (New): GET /v1/places/{placeId} with header field mask.
+  const url = `https://places.googleapis.com/v1/places/${encodeURIComponent(
+    placeId
+  )}?languageCode=es`;
 
-    const response = await fetch(url, {
-      headers: {
-        "X-Goog-Api-Key": apiKey,
-        "X-Goog-FieldMask": "rating,userRatingCount,reviews",
-      },
-      next: { revalidate: 604800 }, // Cache for 1 week
-    });
+  const response = await fetch(url, {
+    headers: {
+      "X-Goog-Api-Key": apiKey,
+      "X-Goog-FieldMask": "rating,userRatingCount,reviews",
+    },
+    next: { revalidate: 604800 }, // Cache for 1 week
+  });
 
-    if (!response.ok) {
-      const errText = await response.text();
-      console.error("Google Places API (New) error:", response.status, errText);
-      return null;
-    }
-
-    const data: NewPlaceDetailsResponse = await response.json();
-
-    // Filter: only 5-star reviews with text. Map to the legacy-shaped
-    // GoogleReview used across the app (testimonials + JSON-LD).
-    const filteredReviews = (data.reviews ?? [])
-      .filter(
-        (review) =>
-          review.rating === 5 &&
-          (review.text?.text ?? review.originalText?.text ?? "").trim().length > 0
-      )
-      .map((review) => ({
-        author_name: review.authorAttribution?.displayName ?? "Paciente",
-        rating: review.rating ?? 5,
-        text: (review.text?.text ?? review.originalText?.text ?? "").trim(),
-        time: review.publishTime
-          ? Math.floor(Date.parse(review.publishTime) / 1000)
-          : 0,
-        relative_time_description: review.relativePublishTimeDescription ?? "",
-        profile_photo_url: review.authorAttribution?.photoUri || "/images/logo.webp",
-        author_url: review.authorAttribution?.uri,
-      }))
-      // Most recent 5-star reviews first.
-      .sort((a, b) => b.time - a.time);
-
-    return {
-      rating: data.rating ?? 5.0,
-      totalReviews: data.userRatingCount ?? 0,
-      reviews: filteredReviews,
-    };
-  } catch (error) {
-    console.error("Error fetching Google Place details:", error);
-    return null;
+  if (!response.ok) {
+    const errText = await response.text();
+    throw new Error(`Google Places API (New) ${response.status}: ${errText.slice(0, 300)}`);
   }
+
+  const data: NewPlaceDetailsResponse = await response.json();
+
+  // Filter: only 5-star reviews with text. Map to the legacy-shaped
+  // GoogleReview used across the app (testimonials + JSON-LD).
+  const filteredReviews = (data.reviews ?? [])
+    .filter(
+      (review) =>
+        review.rating === 5 &&
+        (review.text?.text ?? review.originalText?.text ?? "").trim().length > 0
+    )
+    .map((review) => ({
+      author_name: review.authorAttribution?.displayName ?? "Paciente",
+      rating: review.rating ?? 5,
+      text: (review.text?.text ?? review.originalText?.text ?? "").trim(),
+      time: review.publishTime
+        ? Math.floor(Date.parse(review.publishTime) / 1000)
+        : 0,
+      relative_time_description: review.relativePublishTimeDescription ?? "",
+      profile_photo_url: review.authorAttribution?.photoUri || "/images/logo.webp",
+      author_url: review.authorAttribution?.uri,
+    }))
+    // Most recent 5-star reviews first.
+    .sort((a, b) => b.time - a.time);
+
+  return {
+    rating: data.rating ?? 5.0,
+    totalReviews: data.userRatingCount ?? 0,
+    reviews: filteredReviews,
+  };
 }
 
-// Cached version - revalidates every week
-export const getGooglePlaceData = unstable_cache(
+// Solo se guardan en caché las respuestas correctas (1 semana).
+const getCachedGooglePlaceData = unstable_cache(
   fetchGooglePlaceDetails,
   ["google-place-data"],
   {
@@ -107,3 +102,17 @@ export const getGooglePlaceData = unstable_cache(
     tags: ["google-reviews"],
   }
 );
+
+export async function getGooglePlaceData(): Promise<GooglePlaceData | null> {
+  if (!process.env.GOOGLE_PLACES_API_KEY || !process.env.GOOGLE_PLACE_ID) {
+    console.warn("Google Places API key or Place ID not configured");
+    return null;
+  }
+
+  try {
+    return await getCachedGooglePlaceData();
+  } catch (error) {
+    console.error("Error fetching Google Place details:", error);
+    return null;
+  }
+}
