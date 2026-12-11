@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 61 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-12-10 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 11/12/2026
+## Tanda 94 — cambios del 2026-12-10 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-12-10
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-10
-- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog  — sin datos de inspección · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/anticonceptivos-despues-del-parto-lactancia  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-12-10
+- [x] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-10
+- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-09 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/blog  — sin datos de inspección · pedida 2026-09-25 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/blog/anticonceptivos-despues-del-parto-lactancia  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
 
 ## Tanda 96
 
@@ -137,6 +137,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-08 | 10 | Tanda 81 |
 | 2026-12-09 | 10 | Tanda 89 |
 | 2026-12-10 | 10 | Tanda 93 |
+| 2026-12-11 | 10 | Tanda 94 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
