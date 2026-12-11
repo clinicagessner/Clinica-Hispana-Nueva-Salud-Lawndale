@@ -1,0 +1,68 @@
+{
+ "fecha": "2026-12-11",
+ "commit": "hero móvil",
+ "lighthouse": "13.0.0 CLI, headless, throttling simulado, móvil",
+ "base": "https://www.nuevasaludlawndale.com",
+ "corridas": [
+  {
+   "p": "/",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2032,
+   "CLS": 0,
+   "TBT": 36,
+   "a11yFallos": []
+  },
+  {
+   "p": "/",
+   "i": 2,
+   "perf": 91,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 3432,
+   "CLS": 0,
+   "TBT": 41,
+   "a11yFallos": []
+  },
+  {
+   "p": "/",
+   "i": 3,
+   "perf": 97,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2336,
+   "CLS": 0,
+   "TBT": 38,
+   "a11yFallos": []
+  }
+ ],
+ "medianas": [
+  {
+   "p": "/",
+   "perf": 97,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2336,
+   "CLS": 0,
+   "TBT": 38
+  }
+ ],
+ "hero_px": {
+  "antes": {
+   "360": 1230,
+   "393": 1166
+  },
+  "despues": {
+   "360": 875,
+   "393": 811,
+   "440": 876
+  }
+ },
+ "nota": "Una de las tres corridas dio 91 y LCP 3,4 s; las otras dos, 99 y 97. Mediana 97 / 2,3 s frente a 98 / 2,2 s tras la barra: dentro de la variación entre tandas."
+}
