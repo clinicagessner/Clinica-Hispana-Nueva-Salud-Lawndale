@@ -25,7 +25,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-11
 - [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-11
 
-## Tanda 102
+## Tanda 105 — cambios del 2026-12-11 (pregunta sobre niños en la home)
+
+- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-11
+- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-11
+
+## Tanda 106
 
 - [ ] https://www.nuevasaludlawndale.com/walk-in  — cambiada 2026-12-11 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 84 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-18 · indexada · pedida 2026-11-30 · 24 impr.
@@ -38,7 +43,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-11 · rastreada 2026-09-03 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
 
-## Tanda 103
+## Tanda 107
 
 - [ ] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
@@ -51,7 +56,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/suturas-heridas  — cambiada 2026-09-26 · desconocida · pedida 2026-11-17 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-09-09 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 
-## Tanda 104
+## Tanda 108
 
 - [ ] https://www.nuevasaludlawndale.com/en/services/unas-encarnadas  — cambiada 2026-09-09 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-09 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
