@@ -191,34 +191,34 @@ export async function Footer() {
             <h3 className="text-xs font-bold uppercase tracking-widest text-yellow-accent mb-4">
               {t("common.navigation")}
             </h3>
-            <ul className="space-y-2.5">
+            <ul className="space-y-2.5 max-sm:space-y-0">
               <li>
-                <Link href="/services" className="text-white/80 hover:text-white text-sm transition-colors">
+                <Link href="/services" className="text-white/80 hover:text-white text-sm transition-colors max-sm:inline-flex max-sm:min-h-8 max-sm:items-center">
                   {t("nav.services")}
                 </Link>
               </li>
               <li>
-                <Link href="/#chronic-care" className="text-white/80 hover:text-white text-sm transition-colors">
+                <Link href="/#chronic-care" className="text-white/80 hover:text-white text-sm transition-colors max-sm:inline-flex max-sm:min-h-8 max-sm:items-center">
                   {t("nav.chronicCare")}
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="text-white/80 hover:text-white text-sm transition-colors">
+                <Link href="/blog" className="text-white/80 hover:text-white text-sm transition-colors max-sm:inline-flex max-sm:min-h-8 max-sm:items-center">
                   {t("nav.blog")}
                 </Link>
               </li>
               <li>
-                <Link href="/walk-in" className="text-white/80 hover:text-white text-sm transition-colors">
+                <Link href="/walk-in" className="text-white/80 hover:text-white text-sm transition-colors max-sm:inline-flex max-sm:min-h-8 max-sm:items-center">
                   {t("nav.walkIn")}
                 </Link>
               </li>
               <li>
-                <Link href="/promociones" className="text-white/80 hover:text-white text-sm transition-colors">
+                <Link href="/promociones" className="text-white/80 hover:text-white text-sm transition-colors max-sm:inline-flex max-sm:min-h-8 max-sm:items-center">
                   {t("nav.promotions")}
                 </Link>
               </li>
               <li>
-                <Link href="/#contact" className="text-white/80 hover:text-white text-sm transition-colors">
+                <Link href="/#contact" className="text-white/80 hover:text-white text-sm transition-colors max-sm:inline-flex max-sm:min-h-8 max-sm:items-center">
                   {t("nav.contact")}
                 </Link>
               </li>
@@ -238,12 +238,12 @@ export async function Footer() {
                   <h4 className="text-xs font-semibold uppercase tracking-wider text-white/70 mb-1.5">
                     {group.label}
                   </h4>
-                  <ul className="space-y-1.5">
+                  <ul className="space-y-1.5 max-sm:space-y-0">
                     {group.services.map((service) => (
                       <li key={service.id}>
                         <Link
                           href={`/services/${service.slug}`}
-                          className="text-white/80 hover:text-white text-sm transition-colors"
+                          className="text-white/80 hover:text-white text-sm transition-colors max-sm:inline-flex max-sm:min-h-8 max-sm:items-center"
                         >
                           {getServiceNavLabel(service, locale)}
                         </Link>
@@ -277,7 +277,7 @@ export async function Footer() {
               <li>
                 <a
                   href={`tel:${CONTACT_INFO.phone}`}
-                  className="flex items-center gap-2.5 text-white/80 hover:text-white text-sm transition-colors"
+                  className="flex items-center gap-2.5 text-white/80 hover:text-white text-sm transition-colors max-sm:min-h-8"
                 >
                   <Phone className="size-4 shrink-0 text-yellow-accent" aria-hidden="true" />
                   {CONTACT_INFO.phoneFormatted}
@@ -286,7 +286,7 @@ export async function Footer() {
               <li>
                 <a
                   href={`mailto:${CONTACT_INFO.email}`}
-                  className="flex items-center gap-2.5 text-white/80 hover:text-white text-sm transition-colors break-all"
+                  className="flex items-center gap-2.5 text-white/80 hover:text-white text-sm transition-colors break-all max-sm:min-h-8"
                 >
                   <Mail className="size-4 shrink-0 text-yellow-accent" aria-hidden="true" />
                   {CONTACT_INFO.email}

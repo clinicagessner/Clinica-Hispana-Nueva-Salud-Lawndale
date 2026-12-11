@@ -83,7 +83,7 @@ export default async function ServicesPage({ params }: Props) {
       />
       <main className="min-h-screen bg-background">
         {/* Hero Header */}
-        <section className="relative pt-24 pb-10 md:pt-28 md:pb-14 overflow-hidden">
+        <section className="relative pt-6 pb-10 sm:pt-24 md:pt-28 md:pb-14 overflow-hidden">
           <div className="absolute inset-0 bg-linear-to-br from-blue-primary via-blue-dark to-slate-900" />
           <div className="absolute inset-0 opacity-20">
             <Image
@@ -101,7 +101,7 @@ export default async function ServicesPage({ params }: Props) {
           <div className="container relative z-10 mx-auto px-4">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-white/80 hover:text-white mb-4 transition-colors"
+              className="inline-flex min-h-11 items-center gap-2 text-white/80 hover:text-white mb-2 sm:mb-4 transition-colors"
             >
               <ArrowLeft className="size-4" aria-hidden="true" />
               {locale === "en" ? "Back to Home" : "Volver al Inicio"}

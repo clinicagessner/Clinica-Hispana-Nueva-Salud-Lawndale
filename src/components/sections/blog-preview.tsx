@@ -86,7 +86,7 @@ export async function BlogPreview() {
 
                 <Link
                   href={getLocalizedHref(`/blog/${featuredPost.slug}`)}
-                  className="inline-flex items-center gap-2 text-blue-primary font-semibold hover:gap-3 transition-all"
+                  className="inline-flex min-h-11 items-center gap-2 text-blue-primary font-semibold hover:gap-3 transition-all"
                 >
                   {t("readMore")}
                   <span className="sr-only">: {featuredPost.title}</span>

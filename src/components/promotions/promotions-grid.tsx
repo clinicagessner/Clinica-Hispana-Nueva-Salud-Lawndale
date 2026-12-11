@@ -55,7 +55,7 @@ export function PromotionsGrid({
   return (
     <>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {promotions.map((promo) => {
+        {promotions.map((promo, index) => {
           const lp = localizePromotion(promo, locale);
           return (
             <article
@@ -69,9 +69,11 @@ export function PromotionsGrid({
                   alt={lp.alt}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  priority={index === 0}
+                  fetchPriority={index === 0 ? "high" : undefined}
                   className="object-cover"
                 />
-                <span className="absolute left-2 top-2 inline-flex items-center gap-1 rounded-full bg-red-accent px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white shadow-sm">
+                <span className="absolute left-2 top-2 inline-flex items-center gap-1 rounded-full bg-red-accent px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-white shadow-sm">
                   <Clock className="size-3" aria-hidden="true" />
                   {labels.limitedTime}
                 </span>
@@ -79,9 +81,9 @@ export function PromotionsGrid({
 
               <div className="flex flex-1 flex-col gap-2 p-4">
                 <div className="flex items-start justify-between gap-2">
-                  <h3 className="font-heading font-bold text-slate-dark">
+                  <h2 className="font-heading font-bold text-slate-dark">
                     {lp.title}
-                  </h3>
+                  </h2>
                   {lp.price && (
                     <span className="shrink-0 text-lg font-extrabold text-red-accent">
                       {lp.price}
@@ -95,7 +97,7 @@ export function PromotionsGrid({
                 <button
                   type="button"
                   onClick={() => setSelected(lp)}
-                  className="mt-auto inline-flex items-center justify-center gap-2 rounded-lg bg-blue-primary px-4 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-blue-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2"
+                  className="mt-auto inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-blue-primary px-4 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-blue-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2"
                 >
                   {labels.viewDetail}
                   <ArrowRight className="size-4" aria-hidden="true" />

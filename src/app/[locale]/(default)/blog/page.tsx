@@ -69,7 +69,7 @@ export default async function BlogPage({ params }: Props) {
           { name: "Blog", url: `${SITE_CONFIG.baseUrl}${localePath}/blog` },
         ]}
       />
-      <section className="pt-28 pb-16 md:pt-32 md:pb-24 bg-linear-to-b from-blue-light/30 to-background">
+      <section className="pt-8 pb-16 sm:pt-28 md:pt-32 md:pb-24 bg-linear-to-b from-blue-light/30 to-background">
         <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-12">

@@ -135,19 +135,19 @@ export default async function PromocionesPage({ params }: Props) {
 
   return (
     <>
-      <main className="min-h-screen bg-cyan-warm pb-16 pt-24 md:pt-28">
+      <main className="min-h-screen bg-cyan-warm pb-16 pt-4 sm:pt-24 md:pt-28">
         <div className="container mx-auto px-4">
           {/* Back to home */}
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-blue-primary transition-colors hover:text-blue-dark"
+            className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-blue-primary transition-colors hover:text-blue-dark"
           >
             <ArrowLeft weight="bold" className="size-4" />
             {c.backToHome}
           </Link>
 
           {/* Compact header */}
-          <div className="mt-6 max-w-2xl">
+          <div className="mt-2 sm:mt-6 max-w-2xl">
             <span className="inline-flex items-center gap-2 rounded-full bg-red-accent/10 px-4 py-1.5 text-sm font-bold uppercase tracking-wide text-red-accent">
               <Tag weight="fill" className="size-4" />
               {c.eyebrow}
@@ -164,7 +164,7 @@ export default async function PromocionesPage({ params }: Props) {
               href={CONTACT_INFO.googleReviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 shadow-sm ring-1 ring-blue-light/40 transition-transform hover:scale-[1.02]"
+              className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full bg-white px-4 py-2 shadow-sm ring-1 ring-blue-light/40 transition-transform hover:scale-[1.02]"
             >
               <StarRating
                 rating={hasReviews ? rating : 5}

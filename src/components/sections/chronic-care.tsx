@@ -112,10 +112,10 @@ export async function ChronicCare() {
                 ))}
               </div>
 
-              <div className="mt-6 pt-5 border-t border-white/10">
+              <div className="mt-6 pt-2 border-t border-white/10">
                 <Link
                   href="/services/condiciones-cronicas"
-                  className="inline-flex items-center gap-2 text-yellow-accent text-sm font-semibold hover:text-white transition-colors"
+                  className="inline-flex min-h-11 items-center gap-2 text-yellow-accent text-sm font-semibold hover:text-white transition-colors"
                 >
                   {t("learnMore")}
                   <span className="sr-only">

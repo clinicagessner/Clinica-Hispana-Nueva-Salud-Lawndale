@@ -97,7 +97,7 @@ export function ServicesFilter({ services, categories }: ServicesFilterProps) {
       : services.filter((s) => s.category === activeCategory);
 
   const pillBase =
-    "rounded-full px-5 py-2 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2";
+    "inline-flex min-h-11 items-center rounded-full px-5 py-2 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2";
   const pillActive = "bg-blue-primary text-white shadow-lg";
   const pillInactive = "bg-cyan-bg text-blue-primary hover:bg-blue-primary/10";
 
@@ -198,10 +198,10 @@ export function ServicesFilter({ services, categories }: ServicesFilterProps) {
               )}
 
               {/* Footer link */}
-              <div className="mt-auto px-5 py-4 border-t border-slate-light/70 bg-cyan-warm/40">
+              <div className="mt-auto px-5 py-1 border-t border-slate-light/70 bg-cyan-warm/40">
                 <Link
                   href={`/services/${service.slug}`}
-                  className="inline-flex items-center gap-1.5 text-blue-primary font-semibold text-sm group-hover:text-blue-dark group-hover:gap-2.5 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary rounded"
+                  className="flex min-h-11 items-center gap-1.5 text-blue-primary font-semibold text-sm group-hover:text-blue-dark group-hover:gap-2.5 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary rounded"
                 >
                   {t("learnMore")}
                   <span className="sr-only"> — {service.title}</span>

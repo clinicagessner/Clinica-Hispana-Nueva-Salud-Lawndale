@@ -110,7 +110,7 @@ export default async function BlogPostPage({ params }: Props) {
 
       <article>
         {/* Hero Header with Background Image */}
-        <header className="relative pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
+        <header className="relative pt-4 pb-10 sm:pt-32 sm:pb-16 md:pt-40 md:pb-24 overflow-hidden">
           {/* Background Image */}
           {post.image && (
             <div className="absolute inset-0">
@@ -129,9 +129,9 @@ export default async function BlogPostPage({ params }: Props) {
 
           <div className="container mx-auto px-4 relative z-10">
             {/* Back Button */}
-            <div className="mb-8">
+            <div className="mb-3 sm:mb-8">
               <Link href={getLocalizedHref("/blog")}>
-                <Button variant="ghost" className="gap-2 text-white/90 hover:text-white hover:bg-white/10">
+                <Button variant="ghost" className="min-h-11 gap-2 text-white/90 hover:text-white hover:bg-white/10">
                   <ArrowLeft className="w-4 h-4" />
                   {t("backToBlog")}
                 </Button>

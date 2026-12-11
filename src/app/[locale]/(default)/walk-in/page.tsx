@@ -229,7 +229,7 @@ export default async function WalkInPage({ params }: Props) {
     <>
       <main className="min-h-screen">
         {/* Hero */}
-        <section className="relative pt-28 pb-12 md:pt-32 md:pb-16 bg-linear-to-br from-blue-900 via-blue-primary to-blue-900 text-white overflow-hidden">
+        <section className="relative pt-8 pb-10 sm:pt-28 sm:pb-12 md:pt-32 md:pb-16 bg-linear-to-br from-blue-900 via-blue-primary to-blue-900 text-white overflow-hidden">
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-yellow-accent text-slate-dark font-bold text-sm md:text-base rounded-full px-4 py-2 mb-5 shadow-md">
