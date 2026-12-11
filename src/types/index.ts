@@ -6,6 +6,9 @@ export interface Service {
   title: string;
   titleEn?: string;
   shortTitle: string;
+  /** Título corto para tarjetas con foto (home). Si falta, se usa `title`. No es el título SEO. */
+  cardTitle?: string;
+  cardTitleEn?: string;
   shortDescription?: string;
   shortDescriptionEn?: string;
   description: string;

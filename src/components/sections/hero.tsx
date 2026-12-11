@@ -190,7 +190,7 @@ export function Hero({
             {t("contactPrompt")}{" "}
             <a
               href="#contact"
-              className="group inline-flex items-center gap-1 rounded font-semibold text-yellow-accent underline decoration-yellow-accent/40 decoration-2 underline-offset-4 transition-colors duration-200 hover:text-white hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="group inline-flex min-h-11 items-center gap-1 rounded font-semibold text-yellow-accent underline decoration-yellow-accent/40 decoration-2 underline-offset-4 transition-colors duration-200 hover:text-white hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               {t("contactLink")}
               <ArrowRight

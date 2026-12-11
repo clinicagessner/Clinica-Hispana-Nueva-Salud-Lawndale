@@ -138,7 +138,7 @@ export function TestimonialsCarousel({ reviews }: TestimonialsCarouselProps) {
         type="button"
         onClick={scrollPrev}
         aria-label="Anterior"
-        className="absolute left-0 top-1/2 z-10 hidden size-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
+        className="absolute left-0 top-1/2 z-10 hidden size-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
       >
         <ChevronLeft className="size-5" />
       </button>
@@ -146,20 +146,20 @@ export function TestimonialsCarousel({ reviews }: TestimonialsCarouselProps) {
         type="button"
         onClick={scrollNext}
         aria-label="Siguiente"
-        className="absolute right-0 top-1/2 z-10 hidden size-10 translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
+        className="absolute right-0 top-1/2 z-10 hidden size-11 translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
       >
         <ChevronRight className="size-5" />
       </button>
 
       {/* Dots */}
-      <div className="mt-8 flex items-center justify-center gap-1">
+      <div className="mt-6 flex items-center justify-center">
         {scrollSnaps.map((_, index) => (
           <button
             key={index}
             type="button"
             onClick={() => scrollTo(index)}
             aria-label={`Ir a reseña ${index + 1}`}
-            className="group flex h-6 min-w-6 items-center justify-center"
+            className="group flex h-11 min-w-9 items-center justify-center"
           >
             <span
               aria-hidden="true"

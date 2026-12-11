@@ -123,10 +123,10 @@ export function Services() {
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-transparent" />
               <div className="absolute inset-0 p-5 flex flex-col justify-end">
-                <h3 className="text-lg font-heading font-bold text-white mb-0.5">
-                  {service.title}
+                <h3 className="text-lg font-heading font-bold text-white text-balance mb-0.5">
+                  {service.cardTitle}
                 </h3>
                 <span className="inline-flex items-center gap-1.5 text-white/80 text-sm font-medium group-hover:text-white group-hover:gap-2.5 transition-all">
                   {t("learnMore")}

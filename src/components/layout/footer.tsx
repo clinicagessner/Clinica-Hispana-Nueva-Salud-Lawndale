@@ -93,14 +93,14 @@ export async function Footer() {
             <p className="text-white/80 text-sm leading-relaxed mb-5 max-w-xs">
               {t("common.tagline")}
             </p>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2">
               {SOCIAL_LINKS.facebook && (
                 <a
                   href={SOCIAL_LINKS.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <FacebookIcon className="size-4" />
                 </a>
@@ -111,7 +111,7 @@ export async function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <InstagramIcon className="size-4" />
                 </a>
@@ -122,7 +122,7 @@ export async function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="YouTube de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <YoutubeIcon className="size-4" />
                 </a>
@@ -133,7 +133,7 @@ export async function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="X de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <XIcon className="size-4" />
                 </a>
@@ -144,7 +144,7 @@ export async function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="TikTok de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <TikTokIcon className="size-4" />
                 </a>
@@ -155,7 +155,7 @@ export async function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Yelp de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <YelpIcon className="size-4" />
                 </a>
@@ -166,7 +166,7 @@ export async function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Pinterest de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <PinterestIcon className="size-4" />
                 </a>
@@ -178,7 +178,7 @@ export async function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Nextdoor de Clínica Hispana Nueva Salud Lawndale"
-                  className="size-9 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
+                  className="size-11 rounded-lg bg-white/10 hover:bg-yellow-accent hover:text-slate-dark flex items-center justify-center transition-colors"
                 >
                   <House className="size-4" aria-hidden="true" />
                 </a>
@@ -235,7 +235,7 @@ export async function Footer() {
             <div className="grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-1">
               {servicesByCategory.map((group) => (
                 <div key={group.id}>
-                  <h4 className="text-[11px] font-semibold uppercase tracking-wider text-white/70 mb-1.5">
+                  <h4 className="text-xs font-semibold uppercase tracking-wider text-white/70 mb-1.5">
                     {group.label}
                   </h4>
                   <ul className="space-y-1.5">
@@ -319,7 +319,7 @@ export async function Footer() {
         </div>
 
         {/* Medical disclaimer */}
-        <p className="text-white/70 text-[10px] text-center mt-6 max-w-3xl mx-auto leading-relaxed">
+        <p className="text-white/70 text-xs text-center mt-6 max-w-3xl mx-auto leading-relaxed">
           La información proporcionada en este sitio web es solo con fines informativos y no sustituye el consejo médico profesional. Consulte a un profesional de la salud para diagnóstico y tratamiento.
         </p>
       </div>

@@ -190,7 +190,7 @@ export function ContactForm() {
         {errors.mensaje && (
           <p className="text-sm text-destructive">{errors.mensaje.message}</p>
         )}
-        <p className="text-[11px] text-slate-muted leading-snug">
+        <p className="text-xs text-slate-muted leading-snug">
           No comparta información médica delicada aquí. Para temas de salud específicos, llámenos al (832) 530-4188.
         </p>
       </div>

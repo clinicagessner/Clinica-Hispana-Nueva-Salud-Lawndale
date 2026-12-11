@@ -121,7 +121,7 @@ export async function Location() {
                           weight="fill"
                         />
                       </div>
-                      <span className="text-[11px] text-slate-primary font-medium leading-tight">
+                      <span className="text-xs text-slate-primary font-medium leading-tight">
                         {feature.label}
                       </span>
                     </div>

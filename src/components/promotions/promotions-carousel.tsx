@@ -145,7 +145,7 @@ export function PromotionsCarousel({
           type="button"
           onClick={scrollPrev}
           aria-label={labels.prev}
-          className="absolute left-1 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-colors hover:bg-blue-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:left-0 md:-translate-x-1/2"
+          className="absolute left-1 top-1/2 z-10 flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-colors hover:bg-blue-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:left-0 md:-translate-x-1/3"
         >
           <ChevronLeft className="size-5" aria-hidden="true" />
         </button>
@@ -153,21 +153,21 @@ export function PromotionsCarousel({
           type="button"
           onClick={scrollNext}
           aria-label={labels.next}
-          className="absolute right-1 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-colors hover:bg-blue-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:right-0 md:translate-x-1/2"
+          className="absolute right-1 top-1/2 z-10 flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-colors hover:bg-blue-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:right-0 md:translate-x-1/3"
         >
           <ChevronRight className="size-5" aria-hidden="true" />
         </button>
       </div>
 
       {/* Dots */}
-      <div className="mt-6 flex items-center justify-center gap-1">
+      <div className="mt-4 flex items-center justify-center">
         {scrollSnaps.map((_, i) => (
           <button
             key={i}
             type="button"
             onClick={() => scrollTo(i)}
             aria-label={`${labels.openAria} ${i + 1}`}
-            className="group flex h-6 min-w-6 items-center justify-center"
+            className="group flex h-11 min-w-9 items-center justify-center"
           >
             <span
               aria-hidden="true"

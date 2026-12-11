@@ -163,7 +163,7 @@ export function Header() {
             <a
               href={`tel:${CONTACT_INFO.phone}`}
               aria-label={CONTACT_INFO.phoneFormatted}
-              className="bg-red-accent hover:bg-red-accent-dark text-white rounded-full p-2.5 shadow-md transition-colors"
+              className="flex size-11 items-center justify-center bg-red-accent hover:bg-red-accent-dark text-white rounded-full shadow-md transition-colors"
             >
               <Phone className="size-5" aria-hidden="true" />
             </a>
@@ -173,7 +173,7 @@ export function Header() {
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="text-slate-dark hover:text-blue-primary hover:bg-cyan-bg"
+                  className="size-11 text-slate-dark hover:text-blue-primary hover:bg-cyan-bg"
                   aria-label={t("menu")}
                 >
                   <Menu className="size-6" aria-hidden="true" />
