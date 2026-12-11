@@ -1,0 +1,103 @@
+{
+ "fecha": "2026-12-10",
+ "commit": "13963b6",
+ "lighthouse": "13.0.0 CLI, headless, throttling simulado, móvil",
+ "base": "https://www.nuevasaludlawndale.com",
+ "corridas": [
+  {
+   "p": "/",
+   "i": 1,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2125,
+   "CLS": 0,
+   "TBT": 26,
+   "a11yFallos": []
+  },
+  {
+   "p": "/",
+   "i": 2,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2198,
+   "CLS": 0,
+   "TBT": 17,
+   "a11yFallos": []
+  },
+  {
+   "p": "/",
+   "i": 3,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2197,
+   "CLS": 0,
+   "TBT": 23,
+   "a11yFallos": []
+  },
+  {
+   "p": "/services/salud-hombre",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1908,
+   "CLS": 0,
+   "TBT": 6,
+   "a11yFallos": []
+  },
+  {
+   "p": "/services/salud-hombre",
+   "i": 2,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2120,
+   "CLS": 0,
+   "TBT": 51,
+   "a11yFallos": []
+  },
+  {
+   "p": "/services/salud-hombre",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1893,
+   "CLS": 0,
+   "TBT": 18,
+   "a11yFallos": []
+  }
+ ],
+ "medianas": [
+  {
+   "p": "/",
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2197,
+   "CLS": 0,
+   "TBT": 23
+  },
+  {
+   "p": "/services/salud-hombre",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1908,
+   "CLS": 0,
+   "TBT": 18
+  }
+ ],
+ "nota": "Tras publicar la barra fija de contacto en móvil. Antes: / 95 y LCP 2,7 s; salud-hombre 99 y LCP 2,0 s. La mejora de la home no se atribuye a la barra: varía entre tandas."
+}
