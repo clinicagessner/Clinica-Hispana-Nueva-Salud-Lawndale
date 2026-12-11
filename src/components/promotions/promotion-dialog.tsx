@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { X, Check, Phone, MapPin, ClipboardList, Clock } from "lucide-react";
+import { X, Check, Phone, MapPin, ClipboardList, Clock, MessageCircle } from "lucide-react";
 import type { Promotion } from "@/types";
 
 export function promoImage(slug: string): string {
@@ -20,6 +20,12 @@ export function localizePromotion(p: Promotion, locale: string) {
     includes: en ? p.includesEn : p.includes,
     alt: en ? p.altEn : p.alt,
     image: promoImage(p.slug),
+    whatsapp: p.whatsapp
+      ? {
+          url: `https://wa.me/${p.whatsapp.number}?text=${encodeURIComponent(p.whatsapp.text)}`,
+          label: en ? p.whatsapp.labelEn : p.whatsapp.label,
+        }
+      : null,
   };
 }
 
@@ -165,6 +171,18 @@ export function PromotionDialog({
 
           {/* 3 CTAs */}
           <div className="mt-1 flex flex-col gap-2.5">
+            {promo.whatsapp && (
+              <a
+                href={promo.whatsapp.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${promo.whatsapp.label} — ${promo.title}`}
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#1A7F45] px-5 py-3 font-bold text-white shadow-md transition-colors hover:bg-[#156B3A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1A7F45] focus-visible:ring-offset-2"
+              >
+                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                {promo.whatsapp.label}
+              </a>
+            )}
             <a
               href={`tel:${contact.phone}`}
               aria-label={`${labels.ctaCall} ${contact.phoneFormatted} — ${promo.title}`}

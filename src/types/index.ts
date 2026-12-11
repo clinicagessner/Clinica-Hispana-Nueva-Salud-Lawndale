@@ -41,6 +41,10 @@ export interface Promotion {
   /** Descriptive alt for the flyer image. */
   alt: string;
   altEn: string;
+  /** Último día de la promo (AAAA-MM-DD, hora de Houston). Pasado ese día deja de mostrarse en el próximo build. */
+  validUntil?: string;
+  /** Botón de WhatsApp del diálogo: número E.164 sin "+", texto prellenado y etiqueta del botón. */
+  whatsapp?: { number: string; text: string; label: string; labelEn: string };
 }
 
 export interface ContactInfo {
