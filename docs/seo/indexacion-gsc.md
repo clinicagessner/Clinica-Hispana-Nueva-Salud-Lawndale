@@ -9,79 +9,52 @@ Acceso directo (la cuenta está en el índice `/u/2/` de este Chrome):
 Proceso: **Inspección de URLs** → pegar la URL → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-11; sin datos de inspección: --sin-fetch; no hay index-status previo):** 0 de 110 URLs del sitemap indexadas · 110 sin indexar (110 sin datos).
+**Estado (actualizado 2026-12-11; URL Inspection API, datos de hoy 2026-12-11):** 56 de 110 URLs del sitemap indexadas · 54 sin indexar (38 descubierta sin indexar · 13 desconocida · 3 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 41 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 11 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 11 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-61 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
+32 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-12-10 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+## Tanda 101 — cambios del 2026-12-11 (chequeo de la mujer $79 en ginecología (anuncio activo de Meta) y pregunta sobre niños en strep y respiratorias)
 
-- [x] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-12-10
-- [x] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-10
-- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-11
-- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-11
-- [x] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-11
-- [x] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-11
-- [x] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-09 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/blog  — sin datos de inspección · pedida 2026-09-25 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/blog/anticonceptivos-despues-del-parto-lactancia  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-11
+- [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-12-11
+- [ ] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-11
+- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-11
+- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-11
+- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-11
 
-## Tanda 96
+## Tanda 102
 
-- [ ] https://www.nuevasaludlawndale.com/blog/bienvenidos-clinica-hispana-nueva-salud-lawndale  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/infeccion-urinaria-ninos-senales-por-edad  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/informe-ultrasonido-palabras-que-confunden  — cambiada 2026-10-22 · sin datos de inspección · pedida 2026-10-22 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/padres-con-infarto-que-revisar-desde-que-edad  — cambiada 2026-10-29 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/peso-ninos-refrescos-pantallas-como-hablar  — cambiada 2026-11-05 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/piel-seca-comezon-invierno-eccema-cuando-consultar  — cambiada 2026-11-12 · sin datos de inspección · pedida 2026-11-12 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/walk-in  — cambiada 2026-12-11 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 84 impr.
+- [ ] https://www.nuevasaludlawndale.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-18 · indexada · pedida 2026-11-30 · 24 impr.
+- [ ] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-12-11 · rastreada 2026-10-23 · indexada · pedida 2026-11-19 · 2 impr.
+- [ ] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-11 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 72 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/blog  — cambiada 2026-12-11 · rastreada 2026-11-07 · indexada · pedida 2026-10-21 · 6 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-12-09 · 1 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-11 · rastreada 2026-09-03 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
 
-## Tanda 97
+## Tanda 103
 
-- [ ] https://www.nuevasaludlawndale.com/blog/resfriado-gripe-covid-tabla-diferencias  — cambiada 2026-10-08 · sin datos de inspección · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/vejiga-hiperactiva-hombres-urgencia-escapes  — cambiada 2026-11-26 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/infecciones-urinarias  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/sueros-vitaminados  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog  — sin datos de inspección · pedida 2026-10-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/anticonceptivos-despues-del-parto-lactancia  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/bienvenidos-clinica-hispana-nueva-salud-lawndale  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-26 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-heces  — cambiada 2026-09-26 · descubierta sin indexar · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/extraccion-implantes  — cambiada 2026-09-09 · descubierta sin indexar · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/infecciones-urinarias  — cambiada 2026-10-25 · descubierta sin indexar · pedida 2026-11-11 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-tuberculosis  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/suturas-heridas  — cambiada 2026-09-26 · desconocida · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-09-09 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 
-## Tanda 98
+## Tanda 104
 
-- [ ] https://www.nuevasaludlawndale.com/en/blog/infeccion-urinaria-ninos-senales-por-edad  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/informe-ultrasonido-palabras-que-confunden  — cambiada 2026-10-22 · sin datos de inspección · pedida 2026-10-22 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/padres-con-infarto-que-revisar-desde-que-edad  — cambiada 2026-10-29 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/peso-ninos-refrescos-pantallas-como-hablar  — cambiada 2026-11-05 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/piel-seca-comezon-invierno-eccema-cuando-consultar  — cambiada 2026-11-12 · sin datos de inspección · pedida 2026-11-12 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/resfriado-gripe-covid-tabla-diferencias  — cambiada 2026-10-08 · sin datos de inspección · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/vejiga-hiperactiva-hombres-urgencia-escapes  — cambiada 2026-11-26 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
-
-## Tanda 99
-
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-26 · sin datos de inspección · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-heces  — cambiada 2026-09-26 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/extraccion-implantes  — cambiada 2026-09-09 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/infecciones-urinarias  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-tuberculosis  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/suturas-heridas  — cambiada 2026-09-26 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
-
-## Tanda 100
-
-- [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-09-09 · sin datos de inspección · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/unas-encarnadas  — cambiada 2026-09-09 · sin datos de inspección · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-09 · sin datos de inspección · pedida 2026-11-08 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/unas-encarnadas  — cambiada 2026-09-09 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-09 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -690,3 +663,16 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 - [x] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 - [x] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-19 · 0 impr.
 - [x] https://www.nuevasaludlawndale.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
+
+## Tanda 94 — cambios del 2026-12-10 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-12-10
+- [x] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-10
+- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-09 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/blog  — sin datos de inspección · pedida 2026-09-25 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/blog/anticonceptivos-despues-del-parto-lactancia  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
