@@ -36,7 +36,7 @@ export function Hero({
   return (
     <section
       id="home"
-      className="relative isolate overflow-hidden min-h-[calc(100svh-5rem)] flex items-center justify-center py-16 md:py-20"
+      className="relative isolate overflow-hidden min-h-[calc(100svh-5rem)] flex items-center justify-center py-8 sm:py-16 md:py-20"
       aria-labelledby="hero-heading"
     >
       {/* Capa 1 — degradado de marca (fallback si no hay foto) */}
@@ -65,8 +65,8 @@ export function Hero({
 
       <div className="container relative z-10 mx-auto px-4 w-full">
         <div className="mx-auto max-w-3xl text-center text-white">
-          {/* Logo */}
-          <div className="animate-hero-title relative mx-auto mb-5 size-28 md:size-36">
+          {/* Logo: solo sm+. En móvil ya está en la cabecera, justo encima. */}
+          <div className="animate-hero-title relative mx-auto mb-5 hidden size-28 sm:block md:size-36">
             <Image
               src="/images/logo.webp"
               alt={`Logo de ${SITE_CONFIG.name}, clínica médica hispana en Houston TX`}
@@ -109,6 +109,26 @@ export function Hero({
           <p className="animate-hero-subtitle mx-auto max-w-2xl text-base md:text-lg text-blue-light/95 mb-8 leading-relaxed">
             {t("subtitle")}
           </p>
+
+          {/* Valoración de Google junto al titular: solo móvil (en sm+ va en las tarjetas) */}
+          {hasReviews && (
+            <a
+              href={CONTACT_INFO.googleReviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="animate-hero-subtitle -mt-5 mb-6 inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 text-sm font-semibold text-white sm:hidden"
+            >
+              <StarRating
+                rating={rating}
+                starClassName="size-4"
+                emptyClassName="fill-white/25 text-white/25"
+              />
+              <span>
+                {rating.toFixed(1)} · {totalReviews}
+                {t("googleReviews")}
+              </span>
+            </a>
+          )}
 
           {/* Consulta inicial gratis (confirmado por el usuario, 2026-10-13) */}
           <p className="-mt-3 mb-8 flex justify-center">
@@ -181,7 +201,7 @@ export function Hero({
           </p>
 
           {/* Bento cards de vidrio */}
-          <div className="animate-hero-features grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4 max-w-2xl mx-auto">
+          <div className="animate-hero-features grid grid-cols-2 sm:grid-cols-3 gap-3 md:gap-4 max-w-2xl mx-auto">
             {/* Horario */}
             <div className="glass-card rounded-2xl px-4 py-4 flex flex-col items-center text-center gap-1">
               <Clock className="size-6 text-yellow-accent" aria-hidden="true" />
@@ -209,7 +229,7 @@ export function Hero({
               href={CONTACT_INFO.googleReviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="glass-card rounded-2xl px-4 py-4 flex flex-col items-center text-center gap-1 transition-transform hover:scale-[1.03]"
+              className="glass-card rounded-2xl px-4 py-4 hidden sm:flex flex-col items-center text-center gap-1 transition-transform hover:scale-[1.03]"
             >
               <StarRating
                 rating={hasReviews ? rating : 5}
@@ -232,7 +252,7 @@ export function Hero({
       {/* Indicador de scroll */}
       <div
         aria-hidden="true"
-        className="absolute bottom-5 left-1/2 z-10 -translate-x-1/2 text-blue-primary/50 animate-bounce"
+        className="absolute bottom-5 left-1/2 z-10 hidden -translate-x-1/2 text-blue-primary/50 animate-bounce sm:block"
       >
         <ChevronDown className="size-6" />
       </div>
