@@ -153,7 +153,9 @@
     "q11": "How do I find a Hispanic clinic near me?",
     "a11": "If you're searching for a Hispanic clinic near me in Houston, we're in the East End: 7040 Lawndale St # B, Houston, TX 77023. We're a Hispanic and Latino clinic — a medical center and health center near you, with walk-in family medical care every day from 9 AM to 9 PM.",
     "q12": "Can you be my primary care doctor?",
-    "a12": "Yes. We serve as your primary care clinic in Houston: family medicine visits, chronic disease management, lab work and ongoing follow-up, all in Spanish and no insurance needed."
+    "a12": "Yes. We serve as your primary care clinic in Houston: family medicine visits, chronic disease management, lab work and ongoing follow-up, all in Spanish and no insurance needed.",
+    "q13": "Do you see children?",
+    "a13": "Yes. At our East End clinic we see children as well as adults, and you can bring your child in without an appointment. A parent or guardian must come with the minor."
   },
   "location": {
     "title": "Our Medical Center in Houston, TX",

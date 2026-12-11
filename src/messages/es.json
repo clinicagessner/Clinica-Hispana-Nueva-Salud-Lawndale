@@ -153,7 +153,9 @@
     "q11": "¿Cómo encuentro una clínica hispana cerca de mí?",
     "a11": "Si busca una clínica hispana cerca de mí en Houston, estamos en el East End: 7040 Lawndale St # B, Houston, TX 77023. Somos una clínica hispana y latina, un centro médico y centro de salud cerca de usted, con atención médica familiar sin cita todos los días de 9 AM a 9 PM.",
     "q12": "¿Pueden ser mi médico primario?",
-    "a12": "Sí. Funcionamos como su médico primario en Houston: consultas de medicina familiar, control de enfermedades crónicas, laboratorio y seguimiento continuo, todo en español y sin necesidad de seguro médico."
+    "a12": "Sí. Funcionamos como su médico primario en Houston: consultas de medicina familiar, control de enfermedades crónicas, laboratorio y seguimiento continuo, todo en español y sin necesidad de seguro médico.",
+    "q13": "¿Atienden a niños?",
+    "a13": "Sí. En nuestra clínica del East End vemos tanto a niños como a adultos, y puede traer a su hijo sin cita. El menor debe llegar acompañado de su padre, madre o tutor."
   },
   "location": {
     "title": "Nuestro Centro Médico en Houston, TX",
