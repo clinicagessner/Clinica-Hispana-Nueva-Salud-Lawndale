@@ -1,0 +1,101 @@
+{
+ "fecha": "2026-12-11",
+ "commit": "95ad083",
+ "lighthouse": "13.0.0 CLI, headless, throttling simulado, móvil",
+ "base": "https://www.nuevasaludlawndale.com",
+ "corridas": [
+  {
+   "p": "/",
+   "i": 1,
+   "perf": 92,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 3283,
+   "CLS": 0,
+   "TBT": 53,
+   "a11yFallos": []
+  },
+  {
+   "p": "/",
+   "i": 2,
+   "perf": 96,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2697,
+   "CLS": 0,
+   "TBT": 40,
+   "a11yFallos": []
+  },
+  {
+   "p": "/",
+   "i": 3,
+   "perf": 97,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2452,
+   "CLS": 0,
+   "TBT": 45,
+   "a11yFallos": []
+  }
+ ],
+ "medianas": [
+  {
+   "p": "/",
+   "perf": 96,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2697,
+   "CLS": 0,
+   "TBT": 45
+  }
+ ],
+ "control_version_anterior_misma_hora": {
+  "corridas": [
+   {
+    "p": "/",
+    "i": 1,
+    "perf": 88,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "LCP": 3871,
+    "CLS": 0,
+    "TBT": 52,
+    "a11yFallos": []
+   },
+   {
+    "p": "/",
+    "i": 2,
+    "perf": 92,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "LCP": 3276,
+    "CLS": 0,
+    "TBT": 49,
+    "a11yFallos": []
+   },
+   {
+    "p": "/",
+    "i": 3,
+    "perf": 97,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 100,
+    "LCP": 2409,
+    "CLS": 0,
+    "TBT": 43,
+    "a11yFallos": []
+   }
+  ],
+  "mediana": {
+   "perf": 92,
+   "LCP": 3276
+  }
+ },
+ "nota": "El primer despliegue de 95ad083 falló en Vercel a los 14 s (sin acceso a los registros); un commit vacío lo relanzó y completó. Las tres corridas de control se hicieron sin querer sobre la versión anterior, 10 minutos antes: mediana 92 / LCP 3,3 s. La versión nueva da 96 / 2,7 s a la misma hora, así que la bajada frente a la mañana (97 / 2,3 s) es variación de la máquina, no del cambio."
+}
