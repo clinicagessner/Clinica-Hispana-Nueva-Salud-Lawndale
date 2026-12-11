@@ -1,0 +1,1429 @@
+{
+ "fecha": "2026-12-10",
+ "lighthouse": "13.0.0 CLI, headless, throttling simulado",
+ "base": "https://www.nuevasaludlawndale.com",
+ "corridas": [
+  {
+   "path": "/",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 90,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1519,
+   "LCP": 2838,
+   "TBT": 249,
+   "CLS": 0,
+   "SI": 2814,
+   "peso_kb": 1095,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time",
+     "mainthread-work-breakdown",
+     "unused-javascript",
+     "image-delivery-insight",
+     "legacy-javascript-insight"
+    ]
+   }
+  },
+  {
+   "path": "/services",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1596,
+   "LCP": 2227,
+   "TBT": 14,
+   "CLS": 0,
+   "SI": 1841,
+   "peso_kb": 782,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services/salud-hombre",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1257,
+   "LCP": 1947,
+   "TBT": 15,
+   "CLS": 0,
+   "SI": 1358,
+   "peso_kb": 690,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/services/ginecologia",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1260,
+   "LCP": 1928,
+   "TBT": 13,
+   "CLS": 0,
+   "SI": 1321,
+   "peso_kb": 686,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/promociones",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 85,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1266,
+   "LCP": 4239,
+   "TBT": 33,
+   "CLS": 0,
+   "SI": 2368,
+   "peso_kb": 1069,
+   "fallos": {
+    "accessibility": [
+     "heading-order"
+    ],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "unused-javascript",
+     "image-delivery-insight",
+     "legacy-javascript-insight"
+    ]
+   }
+  },
+  {
+   "path": "/walk-in",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1469,
+   "LCP": 2127,
+   "TBT": 14,
+   "CLS": 0,
+   "SI": 1738,
+   "peso_kb": 574,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "render-blocking-insight"
+    ]
+   }
+  },
+  {
+   "path": "/blog",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1341,
+   "LCP": 2061,
+   "TBT": 16,
+   "CLS": 0,
+   "SI": 1454,
+   "peso_kb": 842,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1329,
+   "LCP": 1879,
+   "TBT": 19,
+   "CLS": 0,
+   "SI": 2787,
+   "peso_kb": 621,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/en",
+   "mode": "mobile",
+   "i": 1,
+   "perf": 94,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1356,
+   "LCP": 2946,
+   "TBT": 37,
+   "CLS": 0,
+   "SI": 2211,
+   "peso_kb": 1139,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time",
+     "image-delivery-insight"
+    ]
+   }
+  },
+  {
+   "path": "/",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 531,
+   "LCP": 688,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 822,
+   "peso_kb": 1375,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 761,
+   "LCP": 856,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 838,
+   "peso_kb": 1231,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/services/salud-hombre",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 500,
+   "LCP": 624,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 613,
+   "peso_kb": 873,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services/ginecologia",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 466,
+   "LCP": 580,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 655,
+   "peso_kb": 937,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/promociones",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 100,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 540,
+   "LCP": 612,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 799,
+   "peso_kb": 992,
+   "fallos": {
+    "accessibility": [
+     "heading-order"
+    ],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/walk-in",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 586,
+   "LCP": 834,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 649,
+   "peso_kb": 845,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/blog",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 597,
+   "LCP": 729,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 622,
+   "peso_kb": 1992,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 545,
+   "LCP": 674,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 806,
+   "peso_kb": 860,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/en",
+   "mode": "desktop",
+   "i": 1,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 566,
+   "LCP": 766,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 818,
+   "peso_kb": 1353,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1379,
+   "LCP": 2219,
+   "TBT": 34,
+   "CLS": 0,
+   "SI": 2208,
+   "peso_kb": 1095,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/services",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1527,
+   "LCP": 2361,
+   "TBT": 23,
+   "CLS": 0,
+   "SI": 1571,
+   "peso_kb": 782,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services/salud-hombre",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1389,
+   "LCP": 1959,
+   "TBT": 51,
+   "CLS": 0,
+   "SI": 1754,
+   "peso_kb": 685,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/services/ginecologia",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1335,
+   "LCP": 1915,
+   "TBT": 15,
+   "CLS": 0,
+   "SI": 1461,
+   "peso_kb": 690,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/promociones",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 92,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1332,
+   "LCP": 3283,
+   "TBT": 52,
+   "CLS": 0,
+   "SI": 2874,
+   "peso_kb": 1070,
+   "fallos": {
+    "accessibility": [
+     "heading-order"
+    ],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "image-delivery-insight"
+    ]
+   }
+  },
+  {
+   "path": "/walk-in",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1300,
+   "LCP": 1838,
+   "TBT": 17,
+   "CLS": 0,
+   "SI": 1657,
+   "peso_kb": 576,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/blog",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1339,
+   "LCP": 1884,
+   "TBT": 12,
+   "CLS": 0,
+   "SI": 1651,
+   "peso_kb": 843,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1312,
+   "LCP": 1886,
+   "TBT": 17,
+   "CLS": 0,
+   "SI": 1473,
+   "peso_kb": 624,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/en",
+   "mode": "mobile",
+   "i": 2,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1330,
+   "LCP": 2150,
+   "TBT": 16,
+   "CLS": 0,
+   "SI": 2008,
+   "peso_kb": 1139,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time",
+     "image-delivery-insight"
+    ]
+   }
+  },
+  {
+   "path": "/",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 604,
+   "LCP": 746,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 827,
+   "peso_kb": 1376,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 856,
+   "LCP": 967,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 893,
+   "peso_kb": 1231,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services/salud-hombre",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 488,
+   "LCP": 622,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 599,
+   "peso_kb": 873,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services/ginecologia",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 544,
+   "LCP": 627,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 598,
+   "peso_kb": 936,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/promociones",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 100,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 521,
+   "LCP": 594,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 809,
+   "peso_kb": 989,
+   "fallos": {
+    "accessibility": [
+     "heading-order"
+    ],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/walk-in",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 463,
+   "LCP": 702,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 523,
+   "peso_kb": 843,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/blog",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 516,
+   "LCP": 625,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 702,
+   "peso_kb": 1995,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 486,
+   "LCP": 616,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 519,
+   "peso_kb": 862,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/en",
+   "mode": "desktop",
+   "i": 2,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 504,
+   "LCP": 682,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 721,
+   "peso_kb": 1351,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 95,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1740,
+   "LCP": 2685,
+   "TBT": 14,
+   "CLS": 0,
+   "SI": 2629,
+   "peso_kb": 1093,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "image-delivery-insight"
+    ]
+   }
+  },
+  {
+   "path": "/services",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1755,
+   "LCP": 2251,
+   "TBT": 18,
+   "CLS": 0,
+   "SI": 2043,
+   "peso_kb": 782,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/services/salud-hombre",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1427,
+   "LCP": 2050,
+   "TBT": 12,
+   "CLS": 0,
+   "SI": 2115,
+   "peso_kb": 688,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/services/ginecologia",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1255,
+   "LCP": 1950,
+   "TBT": 19,
+   "CLS": 0,
+   "SI": 1255,
+   "peso_kb": 689,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/promociones",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 82,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1668,
+   "LCP": 4568,
+   "TBT": 32,
+   "CLS": 0,
+   "SI": 2976,
+   "peso_kb": 1070,
+   "fallos": {
+    "accessibility": [
+     "heading-order"
+    ],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "unused-javascript",
+     "image-delivery-insight"
+    ]
+   }
+  },
+  {
+   "path": "/walk-in",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1340,
+   "LCP": 1724,
+   "TBT": 89,
+   "CLS": 0,
+   "SI": 1354,
+   "peso_kb": 574,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "render-blocking-insight"
+    ]
+   }
+  },
+  {
+   "path": "/blog",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1328,
+   "LCP": 1692,
+   "TBT": 19,
+   "CLS": 0,
+   "SI": 1640,
+   "peso_kb": 842,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1464,
+   "LCP": 2074,
+   "TBT": 15,
+   "CLS": 0,
+   "SI": 1478,
+   "peso_kb": 625,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/en",
+   "mode": "mobile",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 1326,
+   "LCP": 2111,
+   "TBT": 31,
+   "CLS": 0,
+   "SI": 2094,
+   "peso_kb": 1138,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 528,
+   "LCP": 682,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 817,
+   "peso_kb": 1374,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 613,
+   "LCP": 681,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 727,
+   "peso_kb": 1231,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services/salud-hombre",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 554,
+   "LCP": 713,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 853,
+   "peso_kb": 874,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/services/ginecologia",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 564,
+   "LCP": 714,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 690,
+   "peso_kb": 940,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/promociones",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 100,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 482,
+   "LCP": 539,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 891,
+   "peso_kb": 990,
+   "fallos": {
+    "accessibility": [
+     "heading-order"
+    ],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/walk-in",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 530,
+   "LCP": 598,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 733,
+   "peso_kb": 843,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/blog",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 640,
+   "LCP": 722,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 691,
+   "peso_kb": 1990,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  },
+  {
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 504,
+   "LCP": 641,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 1035,
+   "peso_kb": 863,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": [
+     "server-response-time"
+    ]
+   }
+  },
+  {
+   "path": "/en",
+   "mode": "desktop",
+   "i": 3,
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "FCP": 606,
+   "LCP": 742,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 881,
+   "peso_kb": 1351,
+   "fallos": {
+    "accessibility": [],
+    "best-practices": [],
+    "seo": [],
+    "perf": []
+   }
+  }
+ ],
+ "nota": "Mediana de 3 corridas por página y modo. /opiniones no existe en este sitio (404). GA4/Ads/Meta cargan con la primera interacción, así que Lighthouse no los ve.",
+ "medianas": [
+  {
+   "mode": "mobile",
+   "path": "/",
+   "perf": 95,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2685,
+   "TBT": 34,
+   "CLS": 0,
+   "peso_kb": 1095
+  },
+  {
+   "mode": "mobile",
+   "path": "/services",
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2251,
+   "TBT": 18,
+   "CLS": 0,
+   "peso_kb": 782
+  },
+  {
+   "mode": "mobile",
+   "path": "/services/salud-hombre",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1959,
+   "TBT": 15,
+   "CLS": 0,
+   "peso_kb": 688
+  },
+  {
+   "mode": "mobile",
+   "path": "/services/ginecologia",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1928,
+   "TBT": 15,
+   "CLS": 0,
+   "peso_kb": 689
+  },
+  {
+   "mode": "mobile",
+   "path": "/promociones",
+   "perf": 85,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 4239,
+   "TBT": 33,
+   "CLS": 0,
+   "peso_kb": 1070
+  },
+  {
+   "mode": "mobile",
+   "path": "/walk-in",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1838,
+   "TBT": 17,
+   "CLS": 0,
+   "peso_kb": 574
+  },
+  {
+   "mode": "mobile",
+   "path": "/blog",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1884,
+   "TBT": 16,
+   "CLS": 0,
+   "peso_kb": 842
+  },
+  {
+   "mode": "mobile",
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 1886,
+   "TBT": 17,
+   "CLS": 0,
+   "peso_kb": 624
+  },
+  {
+   "mode": "mobile",
+   "path": "/en",
+   "perf": 98,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 2150,
+   "TBT": 31,
+   "CLS": 0,
+   "peso_kb": 1139
+  },
+  {
+   "mode": "desktop",
+   "path": "/",
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 688,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 1375
+  },
+  {
+   "mode": "desktop",
+   "path": "/services",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 856,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 1231
+  },
+  {
+   "mode": "desktop",
+   "path": "/services/salud-hombre",
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 624,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 873
+  },
+  {
+   "mode": "desktop",
+   "path": "/services/ginecologia",
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 627,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 937
+  },
+  {
+   "mode": "desktop",
+   "path": "/promociones",
+   "perf": 100,
+   "a11y": 98,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 594,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 990
+  },
+  {
+   "mode": "desktop",
+   "path": "/walk-in",
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 702,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 843
+  },
+  {
+   "mode": "desktop",
+   "path": "/blog",
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 722,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 1992
+  },
+  {
+   "mode": "desktop",
+   "path": "/blog/padres-con-infarto-que-revisar-desde-que-edad",
+   "perf": 100,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 641,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 862
+  },
+  {
+   "mode": "desktop",
+   "path": "/en",
+   "perf": 99,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 100,
+   "LCP": 742,
+   "TBT": 0,
+   "CLS": 0,
+   "peso_kb": 1351
+  }
+ ]
+}
