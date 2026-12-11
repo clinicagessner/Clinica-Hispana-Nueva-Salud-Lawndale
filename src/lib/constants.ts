@@ -430,7 +430,7 @@ ${AREAS_EN}`,
   },
   {
     slug: "enfermedades-respiratorias",
-    dateModified: "2026-09-09",
+    dateModified: "2026-12-11",
     id: "enfermedades-respiratorias",
     image: "/images/services/enfermedades-respiratorias.webp",
     shortTitle: "Respiratorias",
@@ -670,7 +670,7 @@ ${AREAS_EN}`,
   },
   {
     slug: "ginecologia",
-    dateModified: "2026-11-02",
+    dateModified: "2026-12-11",
     id: "ginecologia",
     image: "/images/services/ginecologia.webp",
     shortTitle: "Ginecología",
@@ -765,7 +765,7 @@ Comezón, ardor, flujo con color o cantidad distinta a lo habitual, mal olor o d
 
 ## ¿Cuánto cuesta la consulta de ginecología?
 
-Promociones vigentes: Salud Íntima Femenina por $69 (cultivo íntimo, consulta médica y examen de orina) y Chequeo Completo de la Mujer por $179. Fuera de esos paquetes, la consulta inicial es gratis y el papanicolaou, el cultivo y el ultrasonido tienen precio individual. Pregunta el precio al llegar o llámanos al (832) 530-4188: pago directo en efectivo o tarjeta, sin seguro médico.
+Promociones vigentes: Chequeo de la Mujer por $79, que reúne papanicolaou, examen de orina, orden para mamografía y la consulta ginecológica gratis; Salud Íntima Femenina por $69 (cultivo íntimo, consulta médica y examen de orina) y Chequeo Completo de la Mujer por $179. Fuera de esos paquetes, la consulta inicial es gratis y el papanicolaou, el cultivo y el ultrasonido tienen precio individual. Pregunta el precio al llegar o llámanos al (832) 530-4188: pago directo en efectivo o tarjeta, sin seguro médico.
 
 ${WHY_ES}
 
@@ -813,7 +813,7 @@ Itching, burning, discharge that differs in color or amount from your usual, odo
 
 ## How much does a gynecology visit cost?
 
-Current promotions: Women's Intimate Health for $69 (intimate culture, medical visit and urine test) and Complete Women's Checkup for $179. Outside those packages, the initial visit is free and the Pap smear, culture and ultrasound are priced individually. Ask for the price when you arrive or call us at (832) 530-4188: direct payment by cash or card, no insurance needed.
+Current promotions: Women's Checkup for $79 (Pap smear, free gynecology visit, urine test and a mammogram order), Women's Intimate Health for $69 (intimate culture, medical visit and urine test) and Complete Women's Checkup for $179. Outside those packages, the initial visit is free and the Pap smear, culture and ultrasound are priced individually. Ask for the price when you arrive or call us at (832) 530-4188: direct payment by cash or card, no insurance needed.
 
 ${WHY_EN}
 
@@ -1677,7 +1677,7 @@ ${AREAS_EN}`,
   },
   {
     slug: "prueba-strep",
-    dateModified: "2026-10-15",
+    dateModified: "2026-12-11",
     id: "prueba-strep",
     image: "/images/services/prueba-strep.webp",
     shortTitle: "Strep",

@@ -50,11 +50,13 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       { question: "¿Cuánto tarda la prueba de flu y COVID?", answer: "15 minutos. Es un hisopado nasal que detecta influenza A, influenza B y COVID-19 en la misma muestra." },
       { question: "¿Dan justificante médico para el trabajo?", answer: "Sí. Si la consulta lo justifica, te entregamos una nota médica con los días de reposo el mismo día." },
       { question: "¿Cuándo sirve el antiviral para la gripe?", answer: "Cuando se empieza en las primeras 48 horas de síntomas. Reduce la duración y el riesgo de complicaciones, sobre todo en mayores de 65, embarazadas y personas con asma o diabetes." },
+      { question: "¿Atienden a niños con gripe, tos o fiebre?", answer: "Sí, recibimos tanto a niños como a adultos, de lunes a domingo de 9 AM a 9 PM y sin cita. Un padre, madre o tutor tiene que acompañar al menor." },
     ],
     faqsEn: [
       { question: "How long does the flu and COVID test take?", answer: "15 minutes. It is a nasal swab that detects influenza A, influenza B and COVID-19 from the same sample." },
       { question: "Do you provide a doctor's note for work?", answer: "Yes. If the visit justifies it, we give you a medical note with the days of rest the same day." },
       { question: "When does the flu antiviral help?", answer: "When started within the first 48 hours of symptoms. It shortens the illness and lowers the risk of complications, especially for adults over 65, pregnant women and people with asthma or diabetes." },
+      { question: "Do you see children with the flu, a cough or a fever?", answer: "Yes, we welcome both children and adults, Monday to Sunday from 9 AM to 9 PM, no appointment needed. A parent or guardian has to come with the minor." },
     ],
   },
   "examen-fisico-escolar": {
@@ -174,11 +176,13 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       { question: "¿Cuánto tarda el resultado de la prueba de estreptococo?", answer: "Entre 5 y 10 minutos. Si es positivo, el equipo médico te receta en la misma visita y enviamos la receta electrónica a tu farmacia." },
       { question: "¿Cuándo puedo volver a la escuela o al trabajo?", answer: "Después de 24 horas de antibiótico y sin fiebre ya no contagias." },
       { question: "¿Los adultos también pueden tener estreptococo?", answer: "Sí, aunque es más frecuente entre 5 y 15 años. En adultos con dolor de garganta fuerte, fiebre y sin tos también hacemos la prueba." },
+      { question: "¿Hacen la prueba de estreptococo a niños?", answer: "Sí. En Lawndale la hacemos tanto a niños como a adultos, sin cita, cualquier día de la semana entre las 9 AM y las 9 PM. Si es menor de 18 años, que venga con su padre, madre o tutor." },
     ],
     faqsEn: [
       { question: "How long does the strep test take?", answer: "Between 5 and 10 minutes. If positive, the medical team prescribes at the same visit and we send the e-prescription to your pharmacy." },
       { question: "When can I go back to school or work?", answer: "After 24 hours of antibiotics and with no fever you are no longer contagious." },
       { question: "Can adults get strep throat too?", answer: "Yes, although it is most common between ages 5 and 15. We also test adults with a severe sore throat, fever and no cough." },
+      { question: "Do you do the strep test on children?", answer: "Yes. At Lawndale we test children as well as adults, walk-in, any day of the week between 9 AM and 9 PM. If the patient is under 18, a parent or guardian needs to be with them." },
     ],
   },
   "prueba-tuberculosis": {
