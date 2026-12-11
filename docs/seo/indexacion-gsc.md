@@ -16,24 +16,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 61 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-12-10 (devueltas de la tanda de hoy por el post del blog semanal)
+## Tanda 94 — cambios del 2026-12-10 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-12-10
 - [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-10
-
-## Tanda 95 — cambios del 2026-12-11 (promo chequeos en familia)
-
 - [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-11
 - [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-11
 - [ ] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-11
-
-## Tanda 96
-
 - [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/blog  — sin datos de inspección · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/blog/anticonceptivos-despues-del-parto-lactancia  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
+
+## Tanda 96
+
 - [ ] https://www.nuevasaludlawndale.com/blog/bienvenidos-clinica-hispana-nueva-salud-lawndale  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/blog/infeccion-urinaria-ninos-senales-por-edad  — cambiada 2026-10-25 · sin datos de inspección · pedida 2026-10-25 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/blog/informe-ultrasonido-palabras-que-confunden  — cambiada 2026-10-22 · sin datos de inspección · pedida 2026-10-22 · 0 impr.
