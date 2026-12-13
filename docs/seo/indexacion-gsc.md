@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 32 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 101 — cambios del 2026-12-11 (chequeo de la mujer $79 en ginecología (anuncio activo de Meta) y pregunta sobre niños en strep y respiratorias)  📨 ENVIADA 12/12/2026
+## Tanda 101 — cambios del 2026-12-11 (chequeo de la mujer $79 en ginecología (anuncio activo de Meta) y pregunta sobre niños en strep y respiratorias)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-11
-- [ ] https://www.nuevasaludlawndale.com/walk-in  — cambiada 2026-12-11 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 373 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-18 · indexada · pedida 2026-11-30 · 68 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-12-11 · rastreada 2026-10-23 · indexada · pedida 2026-11-19 · 10 impr.
-- [ ] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-11 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-11 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-11
+- [x] https://www.nuevasaludlawndale.com/walk-in  — cambiada 2026-12-11 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 373 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-18 · indexada · pedida 2026-11-30 · 68 impr.
+- [x] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-12-11 · rastreada 2026-10-23 · indexada · pedida 2026-11-19 · 10 impr.
+- [x] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-11 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-11 · desconocida · pedida 2026-12-04 · 0 impr.
 
 ## Tanda 106
 
@@ -112,6 +112,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-09 | 10 | Tanda 89 |
 | 2026-12-10 | 10 | Tanda 93 |
 | 2026-12-11 | 10 | Tanda 94 |
+| 2026-12-12 | 10 | Tanda 101 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
