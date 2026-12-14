@@ -16,18 +16,23 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 37 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 102  📨 ENVIADA 14/12/2026
+## Tanda 104 — cambios del 2026-12-15 (devueltas por error de GSC el 14/12)
 
-- [ ] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-11 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 187 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/blog  — cambiada 2026-12-11 · rastreada 2026-11-07 · indexada · pedida 2026-10-21 · 13 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-11 · rastreada 2026-09-03 · rastreada sin indexar · pedida 2026-12-09 · 13 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-12-11 · desconocida · pedida 2026-12-09 · 1 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · desconocida · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-heces  — cambiada 2026-09-27 · desconocida · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-15
+- [ ] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-15
+
+## Tanda 102  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-11 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 187 impr.
+- [x] https://www.nuevasaludlawndale.com/en/blog  — cambiada 2026-12-11 · rastreada 2026-11-07 · indexada · pedida 2026-10-21 · 13 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-11 · rastreada 2026-09-03 · rastreada sin indexar · pedida 2026-12-09 · 13 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-12-11 · desconocida · pedida 2026-12-09 · 1 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-09-27 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/examen-heces  — cambiada 2026-09-27 · desconocida · pedida 2026-11-17 · 0 impr.
 
 ## Tanda 103
 
@@ -97,6 +102,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-10 | 10 | Tanda 93 |
 | 2026-12-11 | 10 | Tanda 94 |
 | 2026-12-12 | 10 | Tanda 101 |
+| 2026-12-14 | 10 | Tanda 102 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
