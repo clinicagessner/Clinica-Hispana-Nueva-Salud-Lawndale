@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 44 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 104 — cambios del 2026-12-15 (devueltas por error de GSC el 14/12)  📨 ENVIADA 15/12/2026
+## Tanda 104 — cambios del 2026-12-15 (devueltas por error de GSC el 14/12)  📨 ENVIADA 15/12/2026  ✅ PEDIDA 16/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-15
-- [ ] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-15
-- [ ] https://www.nuevasaludlawndale.com/en/services/extraccion-implantes  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/infecciones-urinarias  — cambiada 2026-10-25 · desconocida · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-tuberculosis  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/sueros-vitaminados  — cambiada 2026-11-18 · desconocida · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/suturas-heridas  — cambiada 2026-09-27 · desconocida · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/ultrasonido  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/unas-encarnadas  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-15
+- [x] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-15
+- [x] https://www.nuevasaludlawndale.com/en/services/extraccion-implantes  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-17 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/infecciones-urinarias  — cambiada 2026-10-25 · desconocida · pedida 2026-11-11 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/prueba-tuberculosis  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/sueros-vitaminados  — cambiada 2026-11-18 · desconocida · pedida 2026-11-28 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/suturas-heridas  — cambiada 2026-09-27 · desconocida · pedida 2026-11-17 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/ultrasonido  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/unas-encarnadas  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
 
 ## Tanda 105
 
@@ -90,6 +90,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-11 | 10 | Tanda 94 |
 | 2026-12-12 | 10 | Tanda 101 |
 | 2026-12-14 | 10 | Tanda 102 |
+| 2026-12-16 | 10 | Tanda 104 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
