@@ -53,6 +53,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   tiktok: "https://www.tiktok.com/@nuevasaludlawndale",
   pinterest: "https://www.pinterest.com/nuevasaludlawndale/",
   nextdoor: "https://nextdoor.com/page/clinica-hispana-nueva-salud-lawndale-houston-tx/",
+  linkedin: "https://www.linkedin.com/company/clinica-hispana-nueva-salud-lawndale/",
 };
 
 // Datos de reviews de respaldo (fallback si Google Places API falla en build).
