@@ -17,6 +17,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 <!-- /tandas:auto -->
 
 ## Tanda 106 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 17/12/2026
+- [ ] https://www.nuevasaludlawndale.com/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
+- [ ] https://www.nuevasaludlawndale.com/en/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
 
 - [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-16
 - [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-16
