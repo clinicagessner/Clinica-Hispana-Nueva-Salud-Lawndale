@@ -16,6 +16,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 53 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
+## Tanda 106 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)
+
+- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-16
+- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-16
+
 ## Tanda 105
 
 - [ ] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
