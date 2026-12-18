@@ -3,6 +3,7 @@ import { getGooglePlaceData } from "@/lib/google-places";
 import { GOOGLE_REVIEWS_DATA } from "@/lib/constants";
 import { Hero } from "@/components/sections/hero";
 import { AboutClinic } from "@/components/sections/about-clinic";
+import { DigestiveSymptoms } from "@/components/sections/digestive-symptoms";
 import { Services } from "@/components/sections/services";
 import { Promotions } from "@/components/sections/promotions";
 import { ChronicCare } from "@/components/sections/chronic-care";
@@ -30,6 +31,7 @@ export default async function HomePage({ params }: Props) {
         rating={placeData?.rating ?? GOOGLE_REVIEWS_DATA.averageRating}
         totalReviews={placeData?.totalReviews ?? GOOGLE_REVIEWS_DATA.totalReviews}
       />
+      <DigestiveSymptoms />
       <AboutClinic />
       <Promotions locale={locale} />
       <Services />
