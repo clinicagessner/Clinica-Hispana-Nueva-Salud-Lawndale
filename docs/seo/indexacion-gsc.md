@@ -9,24 +9,24 @@ Acceso directo (la cuenta está en el índice `/u/2/` de este Chrome):
 Proceso: **Inspección de URLs** → pegar la URL → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-17; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 56 de 110 URLs del sitemap indexadas · 54 sin indexar (30 desconocida · 21 descubierta sin indexar · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-18; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 56 de 112 URLs del sitemap indexadas · 56 sin indexar (30 desconocida · 21 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-53 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
+52 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-20).
 <!-- /tandas:auto -->
 
-## Tanda 106 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
-- [x] https://www.nuevasaludlawndale.com/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
-- [x] https://www.nuevasaludlawndale.com/en/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
+## Tanda 108  📨 ENVIADA 18/12/2026
 
-- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-16
-- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-16
-- [x] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com  — cambiada 2026-12-18 · rastreada 2026-12-11 · indexada · pedida 2026-12-17 · 8492 impr.
+- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-18 · rastreada 2026-12-11 · indexada · pedida 2026-12-17 · 1080 impr.
+- [ ] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-09-27 · desconocida · pedida 2026-12-04 · 0 impr.
 
-## Tanda 107 — cambios del 2026-12-18 (landing de salud del hombre (pendiente del 17/12 por cuota))  ✅ PEDIDA 18/12/2026
+## Tanda 109
 
-- [x] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-18
+- [ ] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-09-10 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -692,3 +692,16 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 - [x] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
 - [x] https://www.nuevasaludlawndale.com/en/services/ultrasonido  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
 - [x] https://www.nuevasaludlawndale.com/en/services/unas-encarnadas  — cambiada 2026-09-10 · desconocida · pedida 2026-11-07 · 0 impr.
+
+## Tanda 106 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
+- [x] https://www.nuevasaludlawndale.com/en/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
+
+- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-16
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-16
+- [x] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
+
+## Tanda 107 — cambios del 2026-12-18 (landing de salud del hombre (pendiente del 17/12 por cuota))  ✅ PEDIDA 18/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-18
