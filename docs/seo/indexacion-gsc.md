@@ -16,13 +16,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 53 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 106 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 17/12/2026
-- [ ] https://www.nuevasaludlawndale.com/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
-- [ ] https://www.nuevasaludlawndale.com/en/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
+## Tanda 106 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
+- [x] https://www.nuevasaludlawndale.com/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
+- [x] https://www.nuevasaludlawndale.com/en/blog/horas-ayuno-segun-analisis-sangre-lawndale  — cambiada 2026-12-17 (post del blog semanal)
 
-- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-16
-- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-16
-- [ ] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-16
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-16
+- [x] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 
 ## Tanda 107 — cambios del 2026-12-18 (landing de salud del hombre (pendiente del 17/12 por cuota))
 
@@ -86,6 +86,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-12 | 10 | Tanda 101 |
 | 2026-12-14 | 10 | Tanda 102 |
 | 2026-12-16 | 10 | Tanda 104 |
+| 2026-12-18 | 5 | Tanda 106 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
