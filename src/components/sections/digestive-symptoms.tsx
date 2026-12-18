@@ -13,7 +13,7 @@ export async function DigestiveSymptoms() {
   return (
     <section
       id="sintomas-digestivos"
-      className="scroll-mt-24 bg-red-accent-bg py-10 md:py-14"
+      className="scroll-mt-24 bg-cyan-bg border-b border-slate-light py-10 md:py-14"
       aria-labelledby="digestive-heading"
     >
       <div className="container mx-auto px-4">
@@ -33,7 +33,12 @@ export async function DigestiveSymptoms() {
           </p>
 
           <div className="mt-7 flex justify-center">
-            <Button asChild variant="outline" size="lg">
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="gap-2 border-blue-primary text-blue-primary hover:bg-blue-primary hover:text-white rounded-full px-8"
+            >
               <Link href="/services/examen-heces">
                 {t("ctaMore")}
                 <ArrowRight className="size-5" aria-hidden="true" />
