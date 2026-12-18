@@ -24,6 +24,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-16
 - [ ] https://www.nuevasaludlawndale.com/en/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 
+## Tanda 107 — cambios del 2026-12-18 (landing de salud del hombre (pendiente del 17/12 por cuota))
+
+- [ ] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-18
+
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
 ## Cómo retomar
