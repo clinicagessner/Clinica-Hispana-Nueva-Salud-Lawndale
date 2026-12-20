@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 43 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
 <!-- /tandas:auto -->
 
-## Tanda 108  📨 ENVIADA 20/12/2026
+## Tanda 108  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com  — cambiada 2026-12-18 · rastreada 2026-12-11 · indexada · pedida 2026-12-17 · 8492 impr.
-- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-18 · rastreada 2026-12-11 · indexada · pedida 2026-12-17 · 1080 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-09-27 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-09-10 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com  — cambiada 2026-12-18 · rastreada 2026-12-11 · indexada · pedida 2026-12-17 · 8492 impr.
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-18 · rastreada 2026-12-11 · indexada · pedida 2026-12-17 · 1080 impr.
+- [x] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-09-27 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-09-10 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-11-18 · desconocida · pedida 2026-12-06 · 0 impr.
 
 ## Tanda 109
 
@@ -97,6 +97,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-16 | 10 | Tanda 104 |
 | 2026-12-18 | 5 | Tanda 106 |
 | 2026-12-18 | 1 | Tanda 107 |
+| 2026-12-20 | 10 | Tanda 108 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
