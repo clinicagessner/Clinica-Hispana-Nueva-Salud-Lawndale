@@ -16,13 +16,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 49 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
 <!-- /tandas:auto -->
 
-## Tanda 109  📨 ENVIADA 21/12/2026
+## Tanda 109  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-09-27 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-09-10 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-09-27 · desconocida · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-09-10 · desconocida · pedida 2026-12-06 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-09-10 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -85,6 +85,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-18 | 5 | Tanda 106 |
 | 2026-12-18 | 1 | Tanda 107 |
 | 2026-12-20 | 10 | Tanda 108 |
+| 2026-12-21 | 5 | Tanda 109 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
