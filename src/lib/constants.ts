@@ -71,11 +71,11 @@ Somos una clínica hispana y latina en Houston: te atendemos 100% en español, s
 
 const WHY_EN = `## Why choose Clínica Hispana Nueva Salud Lawndale?
 
-We are a Hispanic and Latino clinic in Houston: we care for you 100% in Spanish, with no appointment needed and no insurance needed. Find a medical center near you at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, open Monday through Sunday from 9 AM to 9 PM. Our team treats every patient with respect, time and clear explanations.`;
+In Houston's East End, our clinic serves Hispanic and Latino families entirely in Spanish. Walk in whenever it suits you and pay directly, since insurance isn't required. We're at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, near the Gulf Freeway, open seven days a week from 9 AM to 9 PM, and our team takes the time to explain your diagnosis and next steps.`;
 
 const PAYMENT_ES = `## Seguros y formas de pago
 
-No trabajamos con seguros médicos: manejamos precios accesibles y transparentes de pago directo, y aceptamos efectivo y tarjetas. Pregúntanos por el costo de tu servicio antes de tu visita.`;
+En Lawndale no cobramos a través de seguros médicos: todo es de pago directo, con precios accesibles que te decimos de antemano. Puedes pagar en efectivo o con tarjeta, y si quieres saber cuánto cuesta un servicio, pregúntalo en recepción o por teléfono antes de venir.`;
 
 const PAYMENT_EN = `## Insurance and payment
 
