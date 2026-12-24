@@ -1,0 +1,94 @@
+{
+ "es|services|condiciones-cronicas": {
+  "t": "Control de Diabetes, Hipertensión y Colesterol | Lawndale"
+ },
+ "en|services|condiciones-cronicas": {
+  "t": "Diabetes, Hypertension & Cholesterol Care | Nueva Salud Lawndale"
+ },
+ "es|services|tiroides": {
+  "t": "Exámenes y Tratamiento de la Tiroides | Nueva Salud Lawndale"
+ },
+ "es|services|alergias": {
+  "t": "Exámenes y Tratamiento de Alergias | Nueva Salud Lawndale"
+ },
+ "es|services|enfermedades-respiratorias": {
+  "t": "Pruebas de Flu y COVID y Enfermedades Respiratorias | Lawndale",
+  "d": "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Lawndale St, Houston. Sin cita previa, en español."
+ },
+ "en|services|enfermedades-respiratorias": {
+  "t": "Flu & COVID Testing and Respiratory Illness Care | Lawndale",
+  "d": "Flu and COVID testing and respiratory illness treatment on Lawndale St, Houston. Walk-ins welcome, in Spanish."
+ },
+ "es|services|examen-fisico-escolar": {
+  "t": "Chequeos Físicos Escolares y Deportivos | Nueva Salud Lawndale"
+ },
+ "en|services|examen-fisico-escolar": {
+  "t": "School & Sports Physical Exams | Nueva Salud Lawndale"
+ },
+ "en|services|ginecologia": {
+  "t": "Gynecology in Houston: Pap Smear, Cultures & Ultrasound | Lawndale"
+ },
+ "es|services|prueba-embarazo": {
+  "t": "Examen y Diagnóstico de Embarazo | Nueva Salud Lawndale"
+ },
+ "en|services|prueba-embarazo": {
+  "t": "Pregnancy Testing & Confirmation | Nueva Salud Lawndale"
+ },
+ "es|services|extraccion-implantes": {
+  "t": "Extracción de Implantes Subdérmicos | Nueva Salud Lawndale"
+ },
+ "en|services|salud-hombre": {
+  "t": "Urology & Men's Health in Houston: Prostate & PSA | Lawndale"
+ },
+ "es|services|prueba-strep": {
+  "t": "Prueba de Estreptococo (Strep Test) | Nueva Salud Lawndale"
+ },
+ "es|services|enfermedades-transmision-sexual": {
+  "t": "Pruebas de Enfermedades de Transmisión Sexual (STD) | Lawndale"
+ },
+ "en|services|enfermedades-transmision-sexual": {
+  "t": "Sexually Transmitted Disease (STD) Testing | Nueva Salud Lawndale"
+ },
+ "es|services|examenes-inmigracion": {
+  "t": "Examen Médico de Inmigración I-693 | Nueva Salud Lawndale",
+  "d": "Examen médico de inmigración I-693 en Lawndale St, Houston con médico autorizado por USCIS. Vacunas y formulario sellado."
+ },
+ "en|services|examenes-inmigracion": {
+  "t": "Immigration Medical Exam I-693 | Nueva Salud Lawndale",
+  "d": "I-693 immigration medical exam on Lawndale St, Houston with a USCIS-authorized physician. Vaccines and sealed form."
+ },
+ "es|services|vacunas": {
+  "t": "Vacunas contra la Influenza y Toxoide Tetánico | Lawndale"
+ },
+ "en|services|vacunas": {
+  "t": "Flu and Tetanus (Tdap) Vaccines | Nueva Salud Lawndale"
+ },
+ "es|blog|examen-dot-cdl-camioneros-houston": {
+  "t": "Examen DOT para Camioneros Houston: Guía Completa | Lawndale",
+  "d": "Guía completa del examen físico DOT para licencia CDL en Lawndale St, Houston TX. Requisitos, qué esperar, costo y dónde hacerlo en español. Sin cita previa."
+ },
+ "en|blog|examen-dot-cdl-camioneros-houston": {
+  "t": "DOT Physical Exam Houston: Truck Driver Guide | Lawndale"
+ },
+ "es|blog|salud-mujer-houston-servicios-ginecologia": {
+  "t": "Salud de la Mujer Houston: Ginecología en Español | Lawndale"
+ },
+ "en|blog|salud-mujer-houston-servicios-ginecologia": {
+  "t": "Women's Health Houston: Gynecology in Spanish | Lawndale"
+ },
+ "es|blog|control-diabetes-houston-guia-pacientes": {
+  "t": "Control de Diabetes en Houston: Guía para Pacientes Hispanos | Lawndale"
+ },
+ "en|blog|control-diabetes-houston-guia-pacientes": {
+  "t": "Diabetes Management Houston: Guide for Hispanic Patients | Lawndale"
+ },
+ "es|blog|guia-examen-medico-inmigracion-i693-houston": {
+  "t": "Guía Completa: Examen Médico de Inmigración I-693 en Houston | Lawndale"
+ },
+ "en|blog|guia-examen-medico-inmigracion-i693-houston": {
+  "t": "Complete Guide: I-693 Immigration Medical Exam in Houston TX | Lawndale"
+ },
+ "es|blog|bienvenidos-clinica-hispana-nueva-salud-lawndale": {
+  "d": "Conoce nuestra clínica médica hispana en Lawndale St, Houston. Atención profesional en español, precios accesibles y un equipo comprometido con tu salud."
+ }
+}

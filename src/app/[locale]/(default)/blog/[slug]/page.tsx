@@ -13,6 +13,7 @@ import { PostMarkdown } from "@/components/blog/post-markdown";
 import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
 import { I693_POST_SLUGS } from "@/lib/pausas";
 
+import { metaUnica } from "@/lib/meta-unica";
 // Fechas YYYY-MM-DD como fecha local, sin el desfase UTC de new Date("...").
 function formatDate(iso: string, locale: string) {
   const [y, m, d] = iso.split("-").map(Number);
@@ -34,7 +35,7 @@ export async function generateStaticParams() {
   );
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+async function metadataBase({ params }: Props): Promise<Metadata> {
   const { slug, locale } = await params;
   const post = getBlogPost(slug, locale);
 
@@ -268,3 +269,8 @@ export default async function BlogPostPage({ params }: Props) {
 }
 
 // Simple markdown parser (for basic formatting)
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale, slug } = await props.params;
+  return metaUnica(await metadataBase(props), "blog", locale, slug);
+}
