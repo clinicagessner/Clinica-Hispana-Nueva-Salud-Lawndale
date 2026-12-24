@@ -16,15 +16,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 47 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 110  📨 ENVIADA 23/12/2026
+## Tanda 110  📨 ENVIADA 23/12/2026  ✅ PEDIDA 24/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-11-18 · desconocida · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-09-27 · desconocida · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-11-18 · desconocida · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · rastreada 2026-12-16 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-11-18 · desconocida · pedida 2026-12-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-09-27 · desconocida · pedida 2026-12-08 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-11-18 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · rastreada 2026-12-16 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -88,6 +88,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-18 | 1 | Tanda 107 |
 | 2026-12-20 | 10 | Tanda 108 |
 | 2026-12-21 | 5 | Tanda 109 |
+| 2026-12-24 | 7 | Tanda 110 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
