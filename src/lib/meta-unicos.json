@@ -90,5 +90,11 @@
  },
  "es|blog|bienvenidos-clinica-hispana-nueva-salud-lawndale": {
   "d": "Conoce nuestra clínica médica hispana en Lawndale St, Houston. Atención profesional en español, precios accesibles y un equipo comprometido con tu salud."
+ },
+ "es|pagina|walk-in": {
+  "t": "Clínica Sin Cita Houston Abierta 9 AM-9 PM | Nueva Salud Lawndale"
+ },
+ "en|pagina|walk-in": {
+  "t": "Walk-in Clinic Houston Open 9 AM-9 PM | Nueva Salud Lawndale"
  }
 }
