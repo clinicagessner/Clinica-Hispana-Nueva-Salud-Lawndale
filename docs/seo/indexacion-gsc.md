@@ -31,6 +31,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-25
 
+## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
+- [ ] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
+
 ## Tanda 112
 
 - [ ] https://www.nuevasaludlawndale.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · desconocida · pedida 2026-12-10 · 0 impr.
