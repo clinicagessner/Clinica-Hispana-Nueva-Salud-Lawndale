@@ -18,6 +18,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 111  📨 ENVIADA 24/12/2026
 
+- [ ] https://www.nuevasaludlawndale.com/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — post nuevo 2026-12-24 (blog semanal)
+- [ ] https://www.nuevasaludlawndale.com/en/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — post nuevo 2026-12-24 (blog semanal)
 - [ ] https://www.nuevasaludlawndale.com/en/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
