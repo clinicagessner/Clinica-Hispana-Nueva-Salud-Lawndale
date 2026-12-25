@@ -9,14 +9,14 @@ Acceso directo (la cuenta está en el índice `/u/2/` de este Chrome):
 Proceso: **Inspección de URLs** → pegar la URL → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 58 de 114 URLs del sitemap indexadas · 56 sin indexar (26 descubierta sin indexar · 25 desconocida · 3 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 58 de 114 URLs del sitemap indexadas · 56 sin indexar (26 descubierta sin indexar · 25 desconocida · 3 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-37 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-25).
+36 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
-## Tanda 111  📨 ENVIADA 24/12/2026
+## Tanda 111
 
 - [ ] https://www.nuevasaludlawndale.com/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — post nuevo 2026-12-24 (blog semanal)
 - [ ] https://www.nuevasaludlawndale.com/en/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — post nuevo 2026-12-24 (blog semanal)
@@ -24,21 +24,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 
-## Tanda 113 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 113 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-25
-
-## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
-
 - [ ] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-12-25
+
+## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
 - [ ] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
@@ -62,6 +62,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-24 · desconocida · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/farmacia  — cambiada 2026-12-24 · desconocida · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · desconocida · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 
