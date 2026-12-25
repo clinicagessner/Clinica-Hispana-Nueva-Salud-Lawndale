@@ -124,7 +124,7 @@
       "hoursWeekday": "Lunes a Viernes: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Sábado y Domingo: 9:00 AM - 9:00 PM",
       "email": "Correo",
-      "footerNote": "Estamos ubicados en el corazón de Houston, con fácil acceso y estacionamiento gratuito."
+      "footerNote": "Nos encuentras en Lawndale St, Houston, con fácil acceso y estacionamiento gratuito."
     }
   },
   "faq": {
@@ -246,7 +246,7 @@
   "chronicCare": {
     "badge": "Cuidado Continuo",
     "title": "Control de Enfermedades Crónicas",
-    "subtitle": "Programa integral de monitoreo y tratamiento para diabetes, hipertensión, colesterol alto y tiroides. Laboratorio con resultados rápidos, ajuste de medicamentos y educación en español.",
+    "subtitle": "Diabetes, hipertensión, colesterol y tiroides: en Nueva Salud Lawndale hacemos laboratorio y ajuste de medicamentos; en Lawndale St, Houston, educación en español.",
     "conditionsTitle": "Condiciones que tratamos",
     "ctaSchedule": "Agendar Consulta",
     "ctaCall": "Llamar Ahora",
@@ -254,7 +254,7 @@
   },
   "blog": {
     "title": "Blog de Salud",
-    "subtitle": "Consejos de salud, noticias y actualizaciones de nuestra clínica",
+    "subtitle": "Consejos de salud y novedades de Nueva Salud Lawndale",
     "metaTitle": "Blog | Clínica Hispana Nueva Salud Lawndale Houston",
     "metaDescription": "Consejos de salud y artículos en español de Clínica Hispana Nueva Salud Lawndale, Houston TX: medicina familiar, prevención y bienestar.",
     "featured": "Destacado",
@@ -266,7 +266,7 @@
     "by": "Por",
     "relatedPosts": "Artículos Relacionados",
     "ctaTitle": "¿Necesita atención médica?",
-    "ctaDescription": "Estamos aquí para ayudarle. Llame ahora para agendar su cita o visite nuestra clínica sin cita previa.",
+    "ctaDescription": "Nueva Salud Lawndale le ayuda hoy: llame o venga a Lawndale St, Houston sin cita.",
     "callNow": "Llamar ahora:",
     "updatedOn": "Actualizado el",
     "reviewedOn": "Última revisión:",

@@ -77,7 +77,7 @@
     "included": "Included in this service",
     "backToServices": "Back to Services",
     "readyToSchedule": "Ready to schedule your appointment?",
-    "callOrVisit": "Call us now or visit us — no appointment needed",
+    "callOrVisit": "Call Nueva Salud Lawndale or visit us — no appointment needed",
     "relatedServices": "Related Services",
     "faqTitle": "Frequently Asked Questions",
     "categoryEspecial": "Primary Service",
@@ -124,7 +124,7 @@
       "hoursWeekday": "Monday - Friday: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Saturday & Sunday: 9:00 AM - 9:00 PM",
       "email": "Email",
-      "footerNote": "We are located in the heart of Houston, with easy access and free parking."
+      "footerNote": "Find us on Lawndale St, Houston, with easy access and free parking."
     }
   },
   "faq": {
@@ -246,7 +246,7 @@
   "chronicCare": {
     "badge": "Ongoing Care",
     "title": "Chronic Disease Management",
-    "subtitle": "Comprehensive monitoring and treatment program for diabetes, hypertension, high cholesterol, and thyroid conditions. Fast lab results, medication adjustments, and patient education in Spanish.",
+    "subtitle": "Diabetes, hypertension, cholesterol and thyroid: at Nueva Salud Lawndale we handle labs and medication adjustments; on Lawndale St, Houston, education in Spanish.",
     "conditionsTitle": "Conditions we manage",
     "ctaSchedule": "Schedule Appointment",
     "ctaCall": "Call Now",
@@ -266,7 +266,7 @@
     "by": "By",
     "relatedPosts": "Related Articles",
     "ctaTitle": "Need medical attention?",
-    "ctaDescription": "We're here to help. Call now to schedule your appointment or visit our clinic without an appointment.",
+    "ctaDescription": "Nueva Salud Lawndale can help today: call or visit Lawndale St, Houston, no appointment.",
     "callNow": "Call now:",
     "updatedOn": "Updated on",
     "reviewedOn": "Last reviewed:",
