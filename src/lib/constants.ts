@@ -109,9 +109,9 @@ export const SERVICES: Service[] = [
     shortDescriptionEn:
       "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
     description:
-      "Control de diabetes, hipertensión y dislipidemias en Houston, TX. Laboratorio y seguimiento en español, sin necesidad de seguro.",
+      "Control de diabetes, hipertensión y dislipidemias en Lawndale St, Houston. Laboratorio y seguimiento en español, sin necesidad de seguro.",
     descriptionEn:
-      "Diabetes, hypertension and dyslipidemia management in Houston, TX. Lab work and follow-up in Spanish, no insurance needed.",
+      "Diabetes, hypertension and dyslipidemia management on Lawndale St, Houston. Lab work and follow-up in Spanish, no insurance needed.",
     keywords: [
       "control de diabetes houston",
       "doctor diabetes español houston",
@@ -215,9 +215,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
     description:
-      "Exámenes y tratamiento de la tiroides en Houston, TX. Pruebas de laboratorio y control en español, sin necesidad de seguro.",
+      "Exámenes y tratamiento de la tiroides en Lawndale St, Houston. Pruebas de laboratorio y control en español, sin necesidad de seguro.",
     descriptionEn:
-      "Thyroid testing and treatment in Houston, TX. Lab tests and follow-up in Spanish, no insurance needed.",
+      "Thyroid testing and treatment on Lawndale St, Houston. Lab tests and follow-up in Spanish, no insurance needed.",
     keywords: [
       "tiroides houston",
       "examen de tiroides houston",
@@ -329,9 +329,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
     description:
-      "Exámenes y tratamiento de alergias en Houston, TX. Diagnóstico y manejo en español, sin necesidad de seguro.",
+      "Exámenes y tratamiento de alergias en Lawndale St, Houston. Diagnóstico y manejo en español, sin necesidad de seguro.",
     descriptionEn:
-      "Allergy testing and treatment in Houston, TX. Diagnosis and management in Spanish, no insurance needed.",
+      "Allergy testing and treatment on Lawndale St, Houston. Diagnosis and management in Spanish, no insurance needed.",
     keywords: [
       "alergias houston",
       "tratamiento de alergias houston",
@@ -445,9 +445,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
     description:
-      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Houston, TX. Sin cita previa, en español.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Lawndale St, Houston. Sin cita previa. Explicado en español, paso a paso.",
     descriptionEn:
-      "Flu and COVID testing and respiratory illness treatment in Houston, TX. Walk-ins welcome, in Spanish.",
+      "Flu and COVID testing and respiratory illness treatment on Lawndale St, Houston. Walk-ins welcome. Explained in Spanish, step by step.",
     keywords: [
       "prueba de covid houston",
       "prueba de flu houston",
@@ -838,9 +838,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
     description:
-      "Examen y diagnóstico de embarazo en Houston, TX. Pruebas confiables y orientación en español, sin necesidad de seguro.",
+      "Examen y diagnóstico de embarazo en Lawndale St, Houston. Pruebas confiables y orientación en español, sin necesidad de seguro.",
     descriptionEn:
-      "Pregnancy testing and confirmation in Houston, TX. Reliable tests and guidance in Spanish, no insurance needed.",
+      "Pregnancy testing and confirmation on Lawndale St, Houston. Reliable tests and guidance in Spanish, no insurance needed.",
     keywords: [
       "prueba de embarazo houston",
       "examen de embarazo houston",
@@ -952,9 +952,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
     description:
-      "Tratamientos anticonceptivos en Houston, TX: orientación, pastillas e inyección. En español, sin necesidad de seguro.",
+      "Tratamientos anticonceptivos en Lawndale St, Houston: orientación, pastillas e inyección. En español, sin necesidad de seguro.",
     descriptionEn:
-      "Contraceptive methods in Houston, TX: guidance, pills and injection. In Spanish, no insurance needed.",
+      "Contraceptive methods on Lawndale St, Houston: guidance, pills and injection. In Spanish, no insurance needed.",
     keywords: [
       "anticonceptivos houston",
       "metodos anticonceptivos houston",
@@ -1074,9 +1074,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Safe removal of subdermal arm contraceptive implants by trained staff.",
     description:
-      "Extracción de implantes subdérmicos en Houston, TX, procedimiento seguro y en español. Sin necesidad de seguro.",
+      "Extracción de implantes subdérmicos en Lawndale St, Houston, procedimiento seguro y en español. Sin necesidad de seguro.",
     descriptionEn:
-      "Subdermal implant removal in Houston, TX, a safe procedure in Spanish. No insurance needed.",
+      "Subdermal implant removal on Lawndale St, Houston, a safe procedure in Spanish. No insurance needed.",
     keywords: [
       "extraccion de implante subdermico houston",
       "quitar implante del brazo houston",
@@ -1346,9 +1346,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
     description:
-      "Análisis de sangre en Houston, TX: biometría, química, glucosa, colesterol y más. Resultados en español, sin necesidad de seguro.",
+      "Análisis de sangre en Lawndale St, Houston: biometría, química, glucosa, colesterol y más. Resultados en español, sin necesidad de seguro.",
     descriptionEn:
-      "Blood tests in Houston, TX: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, no insurance needed.",
+      "Blood tests on Lawndale St, Houston: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, no insurance needed.",
     keywords: [
       "examenes de sangre houston",
       "analisis de sangre houston",
@@ -1692,9 +1692,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Rapid strep test for sore throat, with same-day result.",
     description:
-      "Prueba de estreptococo (strep test) en Houston, TX. Resultado rápido y tratamiento en español, sin necesidad de seguro.",
+      "Prueba de estreptococo (strep test) en Lawndale St, Houston. Resultado rápido y tratamiento en español, sin necesidad de seguro.",
     descriptionEn:
-      "Strep test in Houston, TX. Fast result and treatment in Spanish, no insurance needed.",
+      "Strep test on Lawndale St, Houston. Fast result and treatment in Spanish, no insurance needed.",
     keywords: [
       "prueba de estreptococo houston",
       "strep test houston",
@@ -1910,9 +1910,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
     description:
-      "Pruebas de ETS/STD confidenciales en Houston, TX. Resultados y tratamiento en español, sin necesidad de seguro.",
+      "Pruebas de ETS/STD confidenciales en Lawndale St, Houston. Resultados y tratamiento en español, sin necesidad de seguro.",
     descriptionEn:
-      "Confidential STD testing in Houston, TX. Results and treatment in Spanish, no insurance needed.",
+      "Confidential STD testing on Lawndale St, Houston. Results and treatment in Spanish, no insurance needed.",
     keywords: [
       "prueba std houston",
       "examen de transmision sexual houston",
@@ -2038,9 +2038,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Alcohol and drug testing for work and paperwork, fast and with documentation.",
     description:
-      "Exámenes de alcohol y drogas en Houston, TX. Para empleo y trámites, en español, sin necesidad de seguro.",
+      "Exámenes de alcohol y drogas en Lawndale St, Houston. Para empleo y trámites, en español, sin necesidad de seguro.",
     descriptionEn:
-      "Alcohol and drug testing in Houston, TX. For employment and paperwork, in Spanish, no insurance needed.",
+      "Alcohol and drug testing on Lawndale St, Houston. For employment and paperwork, in Spanish, no insurance needed.",
     keywords: [
       "examen de drogas houston",
       "prueba de alcohol y drogas houston",
@@ -2152,9 +2152,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
     description:
-      "Electrocardiograma EKG en Houston, TX, rápido y sin dolor. Resultados y atención en español, sin necesidad de seguro.",
+      "Electrocardiograma EKG en Lawndale St, Houston, rápido y sin dolor. Resultados y atención en español, sin necesidad de seguro.",
     descriptionEn:
-      "Electrocardiogram EKG in Houston, TX, fast and painless. Results and care in Spanish, no insurance needed.",
+      "Electrocardiogram EKG on Lawndale St, Houston, fast and painless. Results and care in Spanish, no insurance needed.",
     keywords: [
       "electrocardiograma houston",
       "ekg houston español",
@@ -2262,9 +2262,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
     description:
-      "Ultrasonido y ecografía en Houston, TX: abdominal, pélvico y de embarazo. En español, sin necesidad de seguro.",
+      "Ultrasonido y ecografía en Lawndale St, Houston: abdominal, pélvico y de embarazo. En español, sin necesidad de seguro.",
     descriptionEn:
-      "Ultrasound and sonography in Houston, TX: abdominal, pelvic and pregnancy. In Spanish, no insurance needed.",
+      "Ultrasound and sonography on Lawndale St, Houston: abdominal, pelvic and pregnancy. In Spanish, no insurance needed.",
     keywords: [
       "ultrasonido houston",
       "ecografia houston español",
@@ -2383,9 +2383,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "DOT physical exam for commercial drivers (CDL), with same-day certificate.",
     description:
-      "Examen físico DOT en Houston, TX para licencia CDL, certificado el mismo día y en español. Sin necesidad de seguro.",
+      "Examen físico DOT en Lawndale St, Houston para licencia CDL, certificado el mismo día y en español. Sin necesidad de seguro.",
     descriptionEn:
-      "DOT physical exam in Houston, TX for CDL license, same-day certificate, in Spanish. No insurance needed.",
+      "DOT physical exam on Lawndale St, Houston for CDL license, same-day certificate, in Spanish. No insurance needed.",
     keywords: [
       "examen dot houston",
       "examen fisico dot houston español",
@@ -2509,9 +2509,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
     description:
-      "Examen médico de inmigración I-693 en Houston, TX con médico autorizado por USCIS. Vacunas y formulario sellado.",
+      "Examen médico de inmigración I-693 en Lawndale St, Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     descriptionEn:
-      "I-693 immigration medical exam in Houston, TX with a USCIS-authorized physician. Vaccines and sealed form.",
+      "I-693 immigration medical exam on Lawndale St, Houston with a USCIS-authorized physician. Vaccines and sealed form.",
     keywords: [
       "examen de inmigracion houston",
       "examen medico i-693 houston",
@@ -2625,9 +2625,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
     description:
-      "Vacunas de flu y toxoide tetánico en Houston, TX. Aplicación por personal médico en español, sin necesidad de seguro.",
+      "Vacunas de flu y toxoide tetánico en Lawndale St, Houston. Aplicación por personal médico en español, sin necesidad de seguro.",
     descriptionEn:
-      "Flu and tetanus vaccines in Houston, TX. Administered by medical staff in Spanish, no insurance needed.",
+      "Flu and tetanus vaccines on Lawndale St, Houston. Administered by medical staff in Spanish, no insurance needed.",
     keywords: [
       "vacuna de la flu houston",
       "vacuna contra la influenza houston",
@@ -3081,9 +3081,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
     description:
-      "Cirugías menores en Houston, TX: lunares, quistes y lipomas. Procedimiento ambulatorio en español, sin necesidad de seguro.",
+      "Cirugías menores en Lawndale St, Houston: lunares, quistes y lipomas. Procedimiento ambulatorio en español, sin necesidad de seguro.",
     descriptionEn:
-      "Minor surgery in Houston, TX: moles, cysts and lipomas. Outpatient procedure in Spanish, no insurance needed.",
+      "Minor surgery on Lawndale St, Houston: moles, cysts and lipomas. Outpatient procedure in Spanish, no insurance needed.",
     keywords: [
       "cirugia menor houston",
       "quitar lunar houston",
@@ -3309,9 +3309,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
     description:
-      "Extracción de uñas encarnadas en Houston, TX. Procedimiento con anestesia local en español, sin necesidad de seguro.",
+      "Extracción de uñas encarnadas en Lawndale St, Houston. Procedimiento con anestesia local en español, sin necesidad de seguro.",
     descriptionEn:
-      "Ingrown toenail removal in Houston, TX. Procedure with local anesthesia in Spanish, no insurance needed.",
+      "Ingrown toenail removal on Lawndale St, Houston. Procedure with local anesthesia in Spanish, no insurance needed.",
     keywords: [
       "uña encarnada houston",
       "extraccion de uña encarnada houston",
@@ -3425,9 +3425,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Your prescription travels on its own: we send it to the pharmacy you pick after your visit.",
     description:
-      "Receta electrónica en Houston, TX: al terminar la consulta la enviamos a la farmacia que prefieras, cerca de tu casa o del trabajo. Atención en español.",
+      "Receta electrónica en Lawndale St, Houston: al terminar la consulta la enviamos a la farmacia que prefieras, cerca de tu casa o del trabajo. Atención.",
     descriptionEn:
-      "E-prescriptions in Houston, TX: after your visit we send your prescription electronically to the pharmacy you choose. Spanish-speaking staff.",
+      "E-prescriptions on Lawndale St, Houston: after your visit we send your prescription electronically to the pharmacy you choose. Spanish-speaking staff.",
     keywords: [
       "receta electrónica houston",
       "enviar receta a mi farmacia houston",
