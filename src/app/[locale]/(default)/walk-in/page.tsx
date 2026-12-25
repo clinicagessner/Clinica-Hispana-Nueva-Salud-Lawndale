@@ -64,7 +64,7 @@ const COPY = {
         "slug": "condiciones-cronicas"
       }
     ],
-    "servicesNote": "Algunos exámenes especializados (como el examen de inmigración I-693) recomendamos coordinarlos con anticipación llamando.",
+    "servicesNote": "El examen de inmigración I-693 está temporalmente pausado hasta nuevo aviso. Para otros estudios especializados, llama antes de venir y te decimos si se hacen ese día.",
     "howHeading": "¿Qué pasa cuando llegas?",
     "howSteps": [
       "Entras a la clínica en cualquier momento del horario, de 9 AM a 9 PM.",
@@ -180,7 +180,7 @@ const COPY = {
         "slug": "condiciones-cronicas"
       }
     ],
-    "servicesNote": "For specialized exams (such as the I-693 immigration medical exam) we recommend calling ahead.",
+    "servicesNote": "The I-693 immigration medical exam is temporarily paused until further notice. For other specialized tests, call before you come and we will tell you if they can be done that day.",
     "howHeading": "What happens when you arrive?",
     "howSteps": [
       "You enter the clinic at any point during hours, 9 AM to 9 PM.",
