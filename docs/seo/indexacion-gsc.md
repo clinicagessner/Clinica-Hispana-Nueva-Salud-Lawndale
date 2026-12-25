@@ -24,18 +24,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-11-18 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/curacion-heridas  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 
-## Tanda 113 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
+## Tanda 113 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/promociones  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/services  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en/services  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/services/condiciones-cronicas  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/services/tiroides  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en/services/tiroides  — cambiada 2026-12-25
 
 ## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
 
@@ -129,6 +129,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-20 | 10 | Tanda 108 |
 | 2026-12-21 | 5 | Tanda 109 |
 | 2026-12-24 | 7 | Tanda 110 |
+| 2026-12-25 | 10 | Tanda 113 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
