@@ -46,8 +46,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-25
 - [ ] https://www.nuevasaludlawndale.com/services/infecciones-urinarias  — cambiada 2026-12-25
 
-## Tanda 123 — cambios del 2026-12-25 (aviso de pausa del I-693 en walk-in)
-
 ## Tanda 124
 
 - [ ] https://www.nuevasaludlawndale.com/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — cambiada 2026-12-24 · sin datos de inspección · 0 impr.
