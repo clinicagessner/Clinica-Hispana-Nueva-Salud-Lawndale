@@ -105,9 +105,9 @@ export const SERVICES: Service[] = [
     title: "Control de Diabetes, Hipertensión y Colesterol",
     titleEn: "Diabetes, Hypertension & Cholesterol Care",
     shortDescription:
-      "Exámenes y control de diabetes, presión alta y dislipidemias (colesterol y triglicéridos), con seguimiento cercano.",
+      "Control de diabetes, hipertensión y dislipidemias en Lawndale St, Houston. Laboratorio y seguimiento en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
+      "Diabetes, hypertension and dyslipidemia management on Lawndale St, Houston. Lab work and follow-up in Spanish, no insurance needed.",
     description:
       "Control de diabetes, hipertensión y dislipidemias en Lawndale St, Houston. Laboratorio y seguimiento en español, sin necesidad de seguro.",
     descriptionEn:
@@ -211,9 +211,9 @@ ${AREAS_EN}`,
     title: "Exámenes y Tratamiento de la Tiroides",
     titleEn: "Thyroid Testing & Treatment in Houston | Walk-In Clinic",
     shortDescription:
-      "Diagnóstico y tratamiento de enfermedades de la tiroides (hipotiroidismo e hipertiroidismo) con seguimiento en español.",
+      "Exámenes y tratamiento de la tiroides en Lawndale St, Houston. Pruebas de laboratorio y control en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
+      "Thyroid testing and treatment on Lawndale St, Houston. Lab tests and follow-up in Spanish, no insurance needed.",
     description:
       "Exámenes y tratamiento de la tiroides en Lawndale St, Houston. Pruebas de laboratorio y control en español, sin necesidad de seguro.",
     descriptionEn:
@@ -325,9 +325,9 @@ ${AREAS_EN}`,
     title: "Exámenes y Tratamiento de Alergias",
     titleEn: "Allergy Testing & Treatment in Houston | Walk-In Clinic",
     shortDescription:
-      "Evaluación y tratamiento de alergias estacionales, respiratorias y de la piel, con atención en español.",
+      "Exámenes y tratamiento de alergias en Lawndale St, Houston. Diagnóstico y manejo en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
+      "Allergy testing and treatment on Lawndale St, Houston. Diagnosis and management in Spanish, no insurance needed.",
     description:
       "Exámenes y tratamiento de alergias en Lawndale St, Houston. Diagnóstico y manejo en español, sin necesidad de seguro.",
     descriptionEn:
@@ -441,9 +441,9 @@ ${AREAS_EN}`,
     title: "Pruebas de Flu y COVID y Enfermedades Respiratorias",
     titleEn: "Flu & COVID Testing and Respiratory Illness Care",
     shortDescription:
-      "Pruebas de detección de influenza (flu) y COVID, y tratamiento de gripe, tos y enfermedades respiratorias.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Lawndale St, Houston. Sin cita previa. Explicado en español, paso a paso.",
     shortDescriptionEn:
-      "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
+      "Flu and COVID testing and respiratory illness treatment on Lawndale St, Houston. Walk-ins welcome. Explained in Spanish, step by step.",
     description:
       "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Lawndale St, Houston. Sin cita previa. Explicado en español, paso a paso.",
     descriptionEn:
@@ -557,9 +557,9 @@ ${AREAS_EN}`,
     title: "Chequeos Físicos Escolares y Deportivos",
     titleEn: "School & Sports Physical Exams",
     shortDescription:
-      "Exámenes físicos para la escuela y los deportes, rápidos y con los formularios completados.",
+      "Examen físico escolar y deportivo en el East End de Houston: formularios UIL, de escuela y de campamento llenados en una visita, sin cita y sin seguro.",
     shortDescriptionEn:
-      "Physical exams for school and sports, fast and with the forms completed.",
+      "School and sports physicals in Houston's East End: UIL, school and summer camp forms completed in one visit. Walk-ins welcome, bilingual, no insurance.",
     description:
       "Examen físico escolar y deportivo en el East End de Houston: formularios UIL, de escuela y de campamento llenados en una visita, sin cita y sin seguro.",
     descriptionEn:
@@ -834,9 +834,9 @@ ${AREAS_EN}`,
     title: "Examen y Diagnóstico de Embarazo",
     titleEn: "Pregnancy Testing & Confirmation",
     shortDescription:
-      "Pruebas de embarazo confiables y orientación sobre tus siguientes pasos, en español.",
+      "Examen y diagnóstico de embarazo en Lawndale St, Houston. Pruebas confiables y orientación en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
+      "Pregnancy testing and confirmation on Lawndale St, Houston. Reliable tests and guidance in Spanish, no insurance needed.",
     description:
       "Examen y diagnóstico de embarazo en Lawndale St, Houston. Pruebas confiables y orientación en español, sin necesidad de seguro.",
     descriptionEn:
@@ -948,9 +948,9 @@ ${AREAS_EN}`,
     title: "Anticonceptivos en Houston: Pastillas, Inyección e Implante",
     titleEn: "Birth Control in Houston: Pills, Shot & Implant | Walk-In",
     shortDescription:
-      "Orientación y métodos anticonceptivos (pastillas, inyección y más) para decidir con información, en español.",
+      "Tratamientos anticonceptivos en Lawndale St, Houston: orientación, pastillas e inyección. En español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
+      "Contraceptive methods on Lawndale St, Houston: guidance, pills and injection. In Spanish, no insurance needed.",
     description:
       "Tratamientos anticonceptivos en Lawndale St, Houston: orientación, pastillas e inyección. En español, sin necesidad de seguro.",
     descriptionEn:
@@ -1070,9 +1070,9 @@ ${AREAS_EN}`,
     title: "Extracción de Implantes Subdérmicos",
     titleEn: "Contraceptive Implant Removal in Houston | Walk-In Clinic",
     shortDescription:
-      "Retiro seguro de implantes anticonceptivos subdérmicos del brazo, por personal capacitado.",
+      "Extracción de implantes subdérmicos en Lawndale St, Houston, procedimiento seguro y en español. Sin necesidad de seguro.",
     shortDescriptionEn:
-      "Safe removal of subdermal arm contraceptive implants by trained staff.",
+      "Subdermal implant removal on Lawndale St, Houston, a safe procedure in Spanish. No insurance needed.",
     description:
       "Extracción de implantes subdérmicos en Lawndale St, Houston, procedimiento seguro y en español. Sin necesidad de seguro.",
     descriptionEn:
@@ -1342,9 +1342,9 @@ ${AREAS_EN}`,
     title: "Análisis de Sangre en Houston | Laboratorio",
     titleEn: "Blood Tests in Houston | Affordable Lab in Spanish",
     shortDescription:
-      "Análisis de sangre completos con resultados rápidos e interpretación en español, sin cita previa.",
+      "Análisis de sangre en Lawndale St, Houston: biometría, química, glucosa, colesterol y más. Resultados en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
+      "Blood tests on Lawndale St, Houston: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, no insurance needed.",
     description:
       "Análisis de sangre en Lawndale St, Houston: biometría, química, glucosa, colesterol y más. Resultados en español, sin necesidad de seguro.",
     descriptionEn:
@@ -1454,9 +1454,9 @@ ${AREAS_EN}`,
     title: "Infecciones Urinarias en Houston: Examen y Tratamiento",
     titleEn: "Urinary Infections in Houston: Testing & Treatment",
     shortDescription:
-      "Examen de orina y tratamiento de infecciones urinarias el mismo día, en español.",
+      "Tratamiento de infecciones urinarias y examen de orina el mismo día en una clínica hispana de Houston, TX. En español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Urinalysis and same-day urinary infection treatment, in Spanish.",
+      "Same-day urinary infection treatment and urinalysis at a Hispanic clinic in Houston, TX. In Spanish, no insurance needed.",
     description:
       "Tratamiento de infecciones urinarias y examen de orina el mismo día en una clínica hispana de Houston, TX. En español, sin necesidad de seguro.",
     descriptionEn:
@@ -1578,9 +1578,9 @@ ${AREAS_EN}`,
     title: "Examen de Heces en Houston | Parásitos y Sangre Oculta",
     titleEn: "Stool Test in Houston | Parasites & Occult Blood, Walk-In",
     shortDescription:
-      "Análisis de heces fecales para detectar infecciones y problemas digestivos, en español.",
+      "Examen de heces en el East End de Houston: detecta parásitos, bacterias y sangre oculta, y te explicamos el resultado en español. Sin cita y sin seguro.",
     shortDescriptionEn:
-      "Stool analysis to detect infections and digestive problems, in Spanish.",
+      "Stool tests in Houston's East End to detect parasites, bacteria and hidden blood, with results explained in Spanish or English. No insurance needed.",
     description:
       "Examen de heces en el East End de Houston: detecta parásitos, bacterias y sangre oculta, y te explicamos el resultado en español. Sin cita y sin seguro.",
     descriptionEn:
@@ -1688,9 +1688,9 @@ ${AREAS_EN}`,
     title: "Prueba de Estreptococo (Strep Test)",
     titleEn: "Rapid Strep Test in Houston | Walk-In, Results in Minutes",
     shortDescription:
-      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado el mismo día.",
+      "Prueba de estreptococo (strep test) en Lawndale St, Houston. Resultado rápido y tratamiento en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Rapid strep test for sore throat, with same-day result.",
+      "Strep test on Lawndale St, Houston. Fast result and treatment in Spanish, no insurance needed.",
     description:
       "Prueba de estreptococo (strep test) en Lawndale St, Houston. Resultado rápido y tratamiento en español, sin necesidad de seguro.",
     descriptionEn:
@@ -1798,9 +1798,9 @@ ${AREAS_EN}`,
     title: "Examen de Tuberculosis (TB) en Houston | Prueba PPD Sin Cita",
     titleEn: "TB Test in Houston (PPD Skin Test) | Walk-In, No Insurance",
     shortDescription:
-      "Prueba de tuberculosis (PPD) para trabajo, escuela o trámites, con lectura en español.",
+      "Prueba de tuberculosis en el East End de Houston: PPD en la piel o prueba en sangre (IGRA) para trabajo, escuela o inmigración. Sin cita y sin seguro.",
     shortDescriptionEn:
-      "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
+      "TB testing in Houston's East End: PPD skin test or IGRA blood test for work, school or immigration. Walk-ins welcome, bilingual staff, no insurance needed.",
     description:
       "Prueba de tuberculosis en el East End de Houston: PPD en la piel o prueba en sangre (IGRA) para trabajo, escuela o inmigración. Sin cita y sin seguro.",
     descriptionEn:
@@ -1906,9 +1906,9 @@ ${AREAS_EN}`,
     title: "Pruebas de Enfermedades de Transmisión Sexual (STD)",
     titleEn: "Sexually Transmitted Disease (STD) Testing",
     shortDescription:
-      "Pruebas de enfermedades de transmisión sexual confidenciales y sin juicios, con tratamiento.",
+      "Pruebas de ETS/STD confidenciales en Lawndale St, Houston. Resultados y tratamiento en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
+      "Confidential STD testing on Lawndale St, Houston. Results and treatment in Spanish, no insurance needed.",
     description:
       "Pruebas de ETS/STD confidenciales en Lawndale St, Houston. Resultados y tratamiento en español, sin necesidad de seguro.",
     descriptionEn:
@@ -2034,9 +2034,9 @@ ${AREAS_EN}`,
     title: "Examen de Alcohol y Drogas en Houston | Laboral y DOT",
     titleEn: "Drug & Alcohol Testing in Houston | Employment & DOT",
     shortDescription:
-      "Pruebas de alcohol y drogas para trabajo y trámites, rápidas y con documentación.",
+      "Exámenes de alcohol y drogas en Lawndale St, Houston. Para empleo y trámites, en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Alcohol and drug testing for work and paperwork, fast and with documentation.",
+      "Alcohol and drug testing on Lawndale St, Houston. For employment and paperwork, in Spanish, no insurance needed.",
     description:
       "Exámenes de alcohol y drogas en Lawndale St, Houston. Para empleo y trámites, en español, sin necesidad de seguro.",
     descriptionEn:
@@ -2148,9 +2148,9 @@ ${AREAS_EN}`,
     title: "Electrocardiograma (EKG) en Houston | Sin Cita, en Español",
     titleEn: "EKG Test in Houston | Walk-In, No Insurance Needed",
     shortDescription:
-      "Electrocardiograma (EKG) rápido y sin dolor para evaluar la salud de tu corazón, en español.",
+      "Electrocardiograma EKG en Lawndale St, Houston, rápido y sin dolor. Resultados y atención en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
+      "Electrocardiogram EKG on Lawndale St, Houston, fast and painless. Results and care in Spanish, no insurance needed.",
     description:
       "Electrocardiograma EKG en Lawndale St, Houston, rápido y sin dolor. Resultados y atención en español, sin necesidad de seguro.",
     descriptionEn:
@@ -2258,9 +2258,9 @@ ${AREAS_EN}`,
     title: "Ultrasonido en Houston | Ecografía Abdominal y de Embarazo",
     titleEn: "Ultrasound in Houston | Abdominal & Pregnancy Sonogram",
     shortDescription:
-      "Ultrasonidos diagnósticos y de embarazo con equipo moderno y atención en español.",
+      "Ultrasonido y ecografía en Lawndale St, Houston: abdominal, pélvico y de embarazo. En español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
+      "Ultrasound and sonography on Lawndale St, Houston: abdominal, pelvic and pregnancy. In Spanish, no insurance needed.",
     description:
       "Ultrasonido y ecografía en Lawndale St, Houston: abdominal, pélvico y de embarazo. En español, sin necesidad de seguro.",
     descriptionEn:
@@ -2379,9 +2379,9 @@ ${AREAS_EN}`,
     title: "Examen Físico DOT en Houston | Licencia CDL",
     titleEn: "DOT Physical Exam in Houston | CDL License",
     shortDescription:
-      "Examen físico DOT para conductores comerciales (CDL), con certificado el mismo día.",
+      "Examen físico DOT en Lawndale St, Houston para licencia CDL, certificado el mismo día y en español. Sin necesidad de seguro.",
     shortDescriptionEn:
-      "DOT physical exam for commercial drivers (CDL), with same-day certificate.",
+      "DOT physical exam on Lawndale St, Houston for CDL license, same-day certificate, in Spanish. No insurance needed.",
     description:
       "Examen físico DOT en Lawndale St, Houston para licencia CDL, certificado el mismo día y en español. Sin necesidad de seguro.",
     descriptionEn:
@@ -2505,9 +2505,9 @@ ${AREAS_EN}`,
     title: "Examen Médico de Inmigración I-693",
     titleEn: "Immigration Medical Exam I-693",
     shortDescription:
-      "Examen médico de inmigración con médico autorizado por USCIS y el Formulario I-693 sellado.",
+      "Examen médico de inmigración I-693 en Lawndale St, Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     shortDescriptionEn:
-      "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
+      "I-693 immigration medical exam on Lawndale St, Houston with a USCIS-authorized physician. Vaccines and sealed form.",
     description:
       "Examen médico de inmigración I-693 en Lawndale St, Houston con médico autorizado por USCIS. Vacunas y formulario sellado.",
     descriptionEn:
@@ -2621,9 +2621,9 @@ ${AREAS_EN}`,
     title: "Vacunas contra la Influenza y Toxoide Tetánico",
     titleEn: "Flu and Tetanus (Tdap) Vaccines",
     shortDescription:
-      "Vacuna contra la influenza (flu) y toxoide tetánico, aplicadas por personal médico, en español.",
+      "Vacunas de flu y toxoide tetánico en Lawndale St, Houston. Aplicación por personal médico en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
+      "Flu and tetanus vaccines on Lawndale St, Houston. Administered by medical staff in Spanish, no insurance needed.",
     description:
       "Vacunas de flu y toxoide tetánico en Lawndale St, Houston. Aplicación por personal médico en español, sin necesidad de seguro.",
     descriptionEn:
@@ -2731,9 +2731,9 @@ ${AREAS_EN}`,
     title: "Sueros Vitaminados en Houston Sin Cita | Terapia IV",
     titleEn: "Vitamin B12 IV Drip in Houston | Walk-In IV Therapy",
     shortDescription:
-      "Suero de vitamina B12 por vía intravenosa, aplicado por personal médico.",
+      "Suero de vitamina B12 por vía intravenosa en Houston East End. Sin cita, sin seguro, aplicados por personal médico en español. Lunes a domingo 9 AM–9 PM.",
     shortDescriptionEn:
-      "Intravenous vitamin B12 drip, administered by medical staff.",
+      "Vitamin B12 IV drip in Houston East End. Walk-in, no insurance needed, given by medical staff. Open Mon–Sun 9 AM–9 PM.",
     description:
       "Suero de vitamina B12 por vía intravenosa en Houston East End. Sin cita, sin seguro, aplicados por personal médico en español. Lunes a domingo 9 AM–9 PM.",
     descriptionEn:
@@ -2839,9 +2839,9 @@ ${AREAS_EN}`,
     title: "Suturas de Heridas en Houston | Puntos Sin Cita, Sin Seguro",
     titleEn: "Stitches for Cuts in Houston | Walk-In Wound Suturing",
     shortDescription:
-      "Suturas (puntos) para cerrar heridas de forma segura, sin cita previa y en español.",
+      "Suturas de heridas en el East End de Houston: cerramos cortadas con puntos, grapas o adhesivo y anestesia local. Sin cita, en español y sin seguro.",
     shortDescriptionEn:
-      "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
+      "Wound stitches in Houston's East End: we close cuts with sutures, staples or skin glue under local anesthesia. Walk-ins welcome, no insurance needed.",
     description:
       "Suturas de heridas en el East End de Houston: cerramos cortadas con puntos, grapas o adhesivo y anestesia local. Sin cita, en español y sin seguro.",
     descriptionEn:
@@ -2953,9 +2953,9 @@ ${AREAS_EN}`,
     title: "Curación de Heridas en Houston | Limpieza y Vendaje Sin Cita",
     titleEn: "Wound Care in Houston | Cleaning & Dressing, Walk-In Clinic",
     shortDescription:
-      "Limpieza, curación y cambio de vendajes de heridas para una buena cicatrización, en español.",
+      "Curación de heridas en el East End de Houston: limpieza, desinfección, cambio de vendajes y seguimiento de la cicatrización. Sin cita y sin seguro.",
     shortDescriptionEn:
-      "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
+      "Wound care in Houston's East End: cleaning, disinfection, dressing changes and healing follow-up for cuts, burns and infected wounds. No insurance needed.",
     description:
       "Curación de heridas en el East End de Houston: limpieza, desinfección, cambio de vendajes y seguimiento de la cicatrización. Sin cita y sin seguro.",
     descriptionEn:
@@ -3077,9 +3077,9 @@ ${AREAS_EN}`,
     title: "Cirugías Menores en Houston | Quistes, Lipomas y Lunares",
     titleEn: "Minor Surgery in Houston | Cyst, Lipoma & Mole Removal",
     shortDescription:
-      "Procedimientos de cirugía menor ambulatoria (lunares, quistes, lipomas) con anestesia local.",
+      "Cirugías menores en Lawndale St, Houston: lunares, quistes y lipomas. Procedimiento ambulatorio en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
+      "Minor surgery on Lawndale St, Houston: moles, cysts and lipomas. Outpatient procedure in Spanish, no insurance needed.",
     description:
       "Cirugías menores en Lawndale St, Houston: lunares, quistes y lipomas. Procedimiento ambulatorio en español, sin necesidad de seguro.",
     descriptionEn:
@@ -3191,9 +3191,9 @@ ${AREAS_EN}`,
     title: "Drenaje de Abscesos en Houston | Atención Sin Cita, Español",
     titleEn: "Abscess Drainage in Houston | Walk-In, No Insurance Needed",
     shortDescription:
-      "Drenaje de abscesos e infecciones de piel para aliviar el dolor y favorecer la curación.",
+      "Drenaje de abscesos en el East End de Houston: abrimos y limpiamos nacidos, forúnculos y quistes infectados con anestesia local. Sin cita y sin seguro.",
     shortDescriptionEn:
-      "Drainage of abscesses and skin infections to relieve pain and promote healing.",
+      "Abscess drainage in Houston's East End: we open and clean boils and infected cysts under local anesthesia in one visit. Walk-ins welcome, no insurance.",
     description:
       "Drenaje de abscesos en el East End de Houston: abrimos y limpiamos nacidos, forúnculos y quistes infectados con anestesia local. Sin cita y sin seguro.",
     descriptionEn:
@@ -3305,9 +3305,9 @@ ${AREAS_EN}`,
     title: "Uña Encarnada en Houston | Extracción Sin Cita, en Español",
     titleEn: "Ingrown Toenail Removal in Houston | Walk-In, No Insurance",
     shortDescription:
-      "Tratamiento de uñas encarnadas para aliviar el dolor y prevenir infecciones, en español.",
+      "Extracción de uñas encarnadas en Lawndale St, Houston. Procedimiento con anestesia local en español, sin necesidad de seguro.",
     shortDescriptionEn:
-      "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
+      "Ingrown toenail removal on Lawndale St, Houston. Procedure with local anesthesia in Spanish, no insurance needed.",
     description:
       "Extracción de uñas encarnadas en Lawndale St, Houston. Procedimiento con anestesia local en español, sin necesidad de seguro.",
     descriptionEn:
