@@ -11,184 +11,238 @@ type Props = {
 };
 
 const COPY = {
-  es: {
-    title: "Clínica Sin Cita Houston Abierta 9 AM-9 PM | Walk-In",
-    description:
-      "Clínica hispana abierta sin cita previa en Houston, todos los días de 9 AM a 9 PM. Atención en español, cerca de mí. Walk-in clinic en Lawndale St.",
-    h1: "Clínica Hispana Sin Cita en Houston",
-    subtitle:
-      "Abierta los 7 días de la semana, 9 AM a 9 PM. Atención profesional en español, sin necesidad de cita previa.",
-    hoursHeading: "Horario walk-in",
-    hoursDays: ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"],
-    hoursLabel: "9:00 AM – 9:00 PM",
-    hoursNote: "Llegue en cualquier momento dentro del horario. No necesita cita.",
-    servicesHeading: "Servicios disponibles sin cita",
-    servicesIntro:
-      "Estos son los servicios que atendemos como walk-in para que llegue, sea atendido y reciba sus resultados rápido:",
-    services: [
-      { name: "Atención ginecológica (Papanicolaou)", slug: "ginecologia" },
-      { name: "Gripe, tos y síntomas respiratorios", slug: "enfermedades-respiratorias" },
-      { name: "Análisis de sangre y laboratorio", slug: "examenes-sangre" },
-      { name: "Examen físico DOT (camioneros)", slug: "examen-dot" },
-      { name: "Examen físico general (trabajo, escuela, deportes)", slug: "examen-fisico-escolar" },
-      { name: "Vacunas", slug: "vacunas" },
-      { name: "Infecciones urinarias", slug: "infecciones-urinarias" },
-      { name: "Manejo de diabetes, presión y colesterol", slug: "condiciones-cronicas" },
+  "es": {
+    "title": "Clínica Sin Cita Houston Abierta 9 AM-9 PM | Walk-In",
+    "description": "Clínica hispana abierta sin cita previa en Houston, todos los días de 9 AM a 9 PM. Atención en español, cerca de mí. Walk-in clinic en Lawndale St.",
+    "h1": "Clínica Sin Cita en el East End de Houston (Lawndale St)",
+    "subtitle": "En Nueva Salud Lawndale no hay que apartar hora: abrimos de 9 AM a 9 PM los siete días y te atendemos en español.",
+    "hoursHeading": "Horario walk-in",
+    "hoursDays": [
+      "Lunes",
+      "Martes",
+      "Miércoles",
+      "Jueves",
+      "Viernes",
+      "Sábado",
+      "Domingo"
     ],
-    servicesNote:
-      "Algunos exámenes especializados (como el examen de inmigración I-693) recomendamos coordinarlos con anticipación llamando.",
-    howHeading: "¿Cómo funciona la visita walk-in?",
-    howSteps: [
-      "Llegue dentro del horario (9 AM a 9 PM, todos los días).",
-      "Regístrese en recepción con su identificación.",
-      "Lo evalúa nuestro equipo médico y se realizan los análisis si es necesario.",
-      "Recibe tu plan de tratamiento en la consulta y tus resultados de laboratorio rápido.",
+    "hoursLabel": "9:00 AM – 9:00 PM",
+    "hoursNote": "Ven a la hora que te quede mejor entre las 9 AM y las 9 PM.",
+    "servicesHeading": "Motivos de consulta que vemos al momento",
+    "servicesIntro": "Si vienes por alguno de estos motivos, te atendemos el mismo día en Lawndale St y recibes tus resultados rápido:",
+    "services": [
+      {
+        "name": "Papanicolaou y salud de la mujer",
+        "slug": "ginecologia"
+      },
+      {
+        "name": "Tos, congestión, flu y COVID",
+        "slug": "enfermedades-respiratorias"
+      },
+      {
+        "name": "Pruebas de sangre con resultados rápidos",
+        "slug": "examenes-sangre"
+      },
+      {
+        "name": "Examen DOT para choferes",
+        "slug": "examen-dot"
+      },
+      {
+        "name": "Examen físico escolar, deportivo o laboral",
+        "slug": "examen-fisico-escolar"
+      },
+      {
+        "name": "Vacunas de flu y tétanos",
+        "slug": "vacunas"
+      },
+      {
+        "name": "Infección de orina",
+        "slug": "infecciones-urinarias"
+      },
+      {
+        "name": "Control de diabetes, hipertensión y colesterol alto",
+        "slug": "condiciones-cronicas"
+      }
     ],
-    bringHeading: "Qué traer a su visita",
-    bringItems: [
-      "Identificación con foto (ID estatal, pasaporte o licencia)",
-      "Lista de medicamentos que toma actualmente",
-      "Resultados médicos recientes (si tiene)",
+    "servicesNote": "Algunos exámenes especializados (como el examen de inmigración I-693) recomendamos coordinarlos con anticipación llamando.",
+    "howHeading": "¿Qué pasa cuando llegas?",
+    "howSteps": [
+      "Entras a la clínica en cualquier momento del horario, de 9 AM a 9 PM.",
+      "Te registras en el mostrador con una identificación.",
+      "Pasas con el equipo médico, que decide si necesitas análisis.",
+      "Recibe tu plan de tratamiento en la consulta y tus resultados de laboratorio rápido."
     ],
-    bringNote:
-      "No es requisito tener seguro médico. Atendemos sin necesidad de seguro.",
-    locationHeading: "Ubicación",
-    locationCta: "Cómo llegar",
-    callCta: "Llamar ahora",
-    finalCta: "Venga sin cita hoy mismo",
-    finalCtaText:
-      "Estamos abiertos ahora dentro del horario. Sin compromiso, sin papeleo previo, atención profesional en español.",
-    breadcrumbs: [
-      { name: "Inicio", path: "" },
-      { name: "Walk-in / Sin cita", path: "/walk-in" },
+    "bringHeading": "Para que tu visita sea más ágil, trae",
+    "bringItems": [
+      "Tu ID, licencia o pasaporte",
+      "Las medicinas que estás tomando (o una foto de las cajas)",
+      "Tu tarjeta de vacunas, si la tienes a mano",
+      "Análisis recientes, si te hicieron alguno"
     ],
-    faqHeading: "Preguntas frecuentes sobre walk-in",
-    faqs: [
+    "bringNote": "No es requisito tener seguro médico. Atendemos sin necesidad de seguro.",
+    "locationHeading": "Ubicación",
+    "locationCta": "Cómo llegar",
+    "callCta": "Llamar ahora",
+    "finalCta": "Te esperamos hoy en Lawndale St",
+    "finalCtaText": "Abierto hasta las 9 PM. Llegas, te registras y te atiende un equipo que habla tu idioma.",
+    "breadcrumbs": [
       {
-        question: "¿Necesito hacer cita previa?",
-        answer:
-          "No. Atendemos walk-in todos los días de 9 AM a 9 PM. Puede llegar en cualquier momento dentro del horario, sin cita.",
+        "name": "Inicio",
+        "path": ""
       },
       {
-        question: "¿Aceptan pacientes sin seguro médico?",
-        answer:
-          "Sí. Atendemos a todos los pacientes; no necesitas seguro médico. Ofrecemos precios accesibles de pago directo para pacientes sin seguro.",
-      },
-      {
-        question: "¿Atienden los domingos?",
-        answer:
-          "Sí. Estamos abiertos los 7 días de la semana, incluyendo sábados y domingos, de 9 AM a 9 PM.",
-      },
-      {
-        question: "¿En qué idioma me atenderán?",
-        answer:
-          "Toda nuestra atención es 100% en español. También atendemos en inglés si lo prefiere. El personal y el equipo médico son bilingües.",
-      },
-      {
-        question: "¿Atienden niños sin cita?",
-        answer:
-          "Sí, atendemos niños y adultos walk-in. Si requiere atención pediátrica especializada, le recomendamos llamar antes para confirmar disponibilidad del médico.",
-      },
-      {
-        question: "¿Qué métodos de pago aceptan?",
-        answer:
-          "Aceptamos efectivo, tarjetas de crédito y débito. No trabajamos con seguros médicos: ofrecemos precios accesibles de pago directo.",
-      },
-      {
-        question: "¿Cuál es la dirección de la clínica?",
-        answer: `Estamos en ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Llame al ${CONTACT_INFO.phoneFormatted} si necesita indicaciones.`,
-      },
+        "name": "Walk-in / Sin cita",
+        "path": "/walk-in"
+      }
     ],
+    "faqHeading": "Lo que más nos preguntan",
+    "faqs": [
+      {
+        "question": "¿Hace falta cita?",
+        "answer": "No. En Lawndale atendemos conforme llegan los pacientes, todos los días de 9 AM a 9 PM."
+      },
+      {
+        "question": "¿Aceptan pacientes sin seguro médico?",
+        "answer": "Sí. Atendemos a todos los pacientes; no necesitas seguro médico. Ofrecemos precios accesibles de pago directo para pacientes sin seguro."
+      },
+      {
+        "question": "¿Están abiertos el domingo?",
+        "answer": "Sí. Sábado y domingo abrimos igual, de 9 AM a 9 PM."
+      },
+      {
+        "question": "¿Hablan español?",
+        "answer": "Sí, todo el personal. Si prefieres inglés, también te atendemos en inglés."
+      },
+      {
+        "question": "¿Ven a niños?",
+        "answer": "Sí, atendemos niños y adultos sin cita. Para atención pediátrica especializada, llama antes y te confirmamos si el equipo médico está disponible."
+      },
+      {
+        "question": "¿Qué formas de pago manejan?",
+        "answer": "Aceptamos efectivo, tarjetas de crédito y débito. No trabajamos con seguros médicos: ofrecemos precios accesibles de pago directo."
+      },
+      {
+        "question": "¿Cómo llego a la clínica?",
+        "answer": `Estamos en ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Llame al ${CONTACT_INFO.phoneFormatted} si necesita indicaciones.`
+      }
+    ]
   },
-  en: {
-    title: "Walk-in Clinic Houston Open 9 AM-9 PM | No Appointment",
-    description:
-      "Hispanic walk-in clinic in Houston, open 7 days a week 9 AM - 9 PM. Spanish-speaking care near you, no appointment needed. Located on Lawndale St.",
-    h1: "Walk-in Clinic in Houston (Spanish-speaking)",
-    subtitle:
-      "Open 7 days a week, 9 AM to 9 PM. Professional care in Spanish — no appointment required.",
-    hoursHeading: "Walk-in hours",
-    hoursDays: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-    hoursLabel: "9:00 AM – 9:00 PM",
-    hoursNote: "Come in any time within our hours. No appointment needed.",
-    servicesHeading: "Services available without appointment",
-    servicesIntro:
-      "These are the services we provide on a walk-in basis so you can come in, be seen, and get fast results:",
-    services: [
-      { name: "Gynecology care (Pap smear)", slug: "ginecologia" },
-      { name: "Flu, cough and respiratory symptoms", slug: "enfermedades-respiratorias" },
-      { name: "Blood tests and laboratory", slug: "examenes-sangre" },
-      { name: "DOT physical (truck drivers)", slug: "examen-dot" },
-      { name: "General physical exam (work, school, sports)", slug: "examen-fisico-escolar" },
-      { name: "Vaccinations", slug: "vacunas" },
-      { name: "Urinary tract infections", slug: "infecciones-urinarias" },
-      { name: "Diabetes, blood pressure and cholesterol management", slug: "condiciones-cronicas" },
+  "en": {
+    "title": "Walk-in Clinic Houston Open 9 AM-9 PM | No Appointment",
+    "description": "Hispanic walk-in clinic in Houston, open 7 days a week 9 AM - 9 PM. Spanish-speaking care near you, no appointment needed. Located on Lawndale St.",
+    "h1": "Walk-in Clinic in Houston's East End (Lawndale St)",
+    "subtitle": "At Nueva Salud Lawndale there's no time to reserve: we open 9 AM to 9 PM all seven days and see you in Spanish.",
+    "hoursHeading": "Walk-in hours",
+    "hoursDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
     ],
-    servicesNote:
-      "For specialized exams (such as the I-693 immigration medical exam) we recommend calling ahead.",
-    howHeading: "How a walk-in visit works",
-    howSteps: [
-      "Come in within our hours (9 AM to 9 PM, every day).",
-      "Sign in at the front desk with your ID.",
-      "Our medical team evaluates you and orders lab tests if needed.",
-      "Get your care plan at the visit and your lab results quickly.",
+    "hoursLabel": "9:00 AM – 9:00 PM",
+    "hoursNote": "Come at whatever time works best between 9 AM and 9 PM.",
+    "servicesHeading": "Reasons for a visit we handle on the spot",
+    "servicesIntro": "If you come for any of these reasons, we see you the same day on Lawndale St and you get fast results:",
+    "services": [
+      {
+        "name": "Pap smear and women's health",
+        "slug": "ginecologia"
+      },
+      {
+        "name": "Cough, congestion, flu and COVID",
+        "slug": "enfermedades-respiratorias"
+      },
+      {
+        "name": "Blood tests with fast results",
+        "slug": "examenes-sangre"
+      },
+      {
+        "name": "DOT exam for drivers",
+        "slug": "examen-dot"
+      },
+      {
+        "name": "School, sports or work physical",
+        "slug": "examen-fisico-escolar"
+      },
+      {
+        "name": "Flu and tetanus shots",
+        "slug": "vacunas"
+      },
+      {
+        "name": "Urine infection",
+        "slug": "infecciones-urinarias"
+      },
+      {
+        "name": "Diabetes, hypertension and high cholesterol control",
+        "slug": "condiciones-cronicas"
+      }
     ],
-    bringHeading: "What to bring",
-    bringItems: [
-      "Photo ID (state ID, passport or driver's license)",
-      "List of current medications",
-      "Any recent medical test results",
+    "servicesNote": "For specialized exams (such as the I-693 immigration medical exam) we recommend calling ahead.",
+    "howHeading": "What happens when you arrive?",
+    "howSteps": [
+      "You enter the clinic at any point during hours, 9 AM to 9 PM.",
+      "You register at the counter with an ID.",
+      "You see the medical team, which decides whether you need tests.",
+      "Get your care plan at the visit and your lab results quickly."
     ],
-    bringNote:
-      "No insurance required. We treat patients without insurance.",
-    locationHeading: "Location",
-    locationCta: "Get directions",
-    callCta: "Call now",
-    finalCta: "Come in today — no appointment",
-    finalCtaText:
-      "We are open now within our hours. No paperwork required in advance, professional Spanish-speaking care.",
-    breadcrumbs: [
-      { name: "Home", path: "" },
-      { name: "Walk-in / No Appointment", path: "/walk-in" },
+    "bringHeading": "To speed up your visit, bring",
+    "bringItems": [
+      "Your ID, license or passport",
+      "The medicines you're taking (or a photo of the boxes)",
+      "Your vaccine card, if it's handy",
+      "Recent tests, if you had any done"
     ],
-    faqHeading: "Walk-in clinic FAQs",
-    faqs: [
+    "bringNote": "No insurance required. We treat patients without insurance.",
+    "locationHeading": "Location",
+    "locationCta": "Get directions",
+    "callCta": "Call now",
+    "finalCta": "We'll see you today on Lawndale St",
+    "finalCtaText": "Open until 9 PM. You arrive, register and a team that speaks your language takes care of you.",
+    "breadcrumbs": [
       {
-        question: "Do I need an appointment?",
-        answer:
-          "No. We accept walk-ins every day from 9 AM to 9 PM. Come in any time within our hours, no appointment needed.",
+        "name": "Home",
+        "path": ""
       },
       {
-        question: "Do you accept patients without insurance?",
-        answer:
-          "Yes. We treat all patients; no insurance needed. We offer affordable self-pay pricing for uninsured patients.",
-      },
-      {
-        question: "Are you open on Sundays?",
-        answer:
-          "Yes. We are open 7 days a week including Saturdays and Sundays, from 9 AM to 9 PM.",
-      },
-      {
-        question: "What language will I be treated in?",
-        answer:
-          "Our care is fully bilingual. Staff and physicians speak both Spanish and English.",
-      },
-      {
-        question: "Do you see children as walk-ins?",
-        answer:
-          "Yes, we see both children and adults on a walk-in basis. For specialized pediatric care, we recommend calling ahead to confirm physician availability.",
-      },
-      {
-        question: "What payment methods do you accept?",
-        answer:
-          "We accept cash and credit/debit cards. We do not work with insurance: we offer affordable self-pay pricing.",
-      },
-      {
-        question: "What is your address?",
-        answer: `We are located at ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Call ${CONTACT_INFO.phoneFormatted} if you need directions.`,
-      },
+        "name": "Walk-in / No Appointment",
+        "path": "/walk-in"
+      }
     ],
-  },
+    "faqHeading": "What people ask us most",
+    "faqs": [
+      {
+        "question": "Is an appointment needed?",
+        "answer": "No. At Lawndale we see patients as they arrive, every day from 9 AM to 9 PM."
+      },
+      {
+        "question": "Do you accept patients without insurance?",
+        "answer": "Yes. We treat all patients; no insurance needed. We offer affordable self-pay pricing for uninsured patients."
+      },
+      {
+        "question": "Are you open on Sunday?",
+        "answer": "Yes. Saturday and Sunday we open the same, 9 AM to 9 PM."
+      },
+      {
+        "question": "Do you speak Spanish?",
+        "answer": "Yes, the whole staff. If you prefer English, we see you in English too."
+      },
+      {
+        "question": "Do you see children?",
+        "answer": "Yes, we see children and adults without an appointment. For specialized pediatric care, call first and we'll confirm whether the medical team is available."
+      },
+      {
+        "question": "Which payment methods do you take?",
+        "answer": "We accept cash and credit/debit cards. We do not work with insurance: we offer affordable self-pay pricing."
+      },
+      {
+        "question": "How do I get to the clinic?",
+        "answer": `We are located at ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Call ${CONTACT_INFO.phoneFormatted} if you need directions.`
+      }
+    ]
+  }
 } as const;
 
 async function metadataBase({ params }: Props): Promise<Metadata> {
