@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)  📨 ENVIADA 26/12/2026
+## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
-- [ ] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
-- [ ] https://www.nuevasaludlawndale.com/walk-in  — cambiada 2026-12-24
-- [ ] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-24
-- [ ] https://www.nuevasaludlawndale.com/blog/bienvenidos-clinica-hispana-nueva-salud-lawndale  — cambiada 2026-12-24
-- [ ] https://www.nuevasaludlawndale.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
-- [ ] https://www.nuevasaludlawndale.com/services/examenes-inmigracion  — cambiada 2026-12-24
+- [x] https://www.nuevasaludlawndale.com/services/alergias  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en/services/alergias  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [x] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
+- [x] https://www.nuevasaludlawndale.com/walk-in  — cambiada 2026-12-24
+- [x] https://www.nuevasaludlawndale.com/en/walk-in  — cambiada 2026-12-24
+- [x] https://www.nuevasaludlawndale.com/blog/bienvenidos-clinica-hispana-nueva-salud-lawndale  — cambiada 2026-12-24
+- [x] https://www.nuevasaludlawndale.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [x] https://www.nuevasaludlawndale.com/services/examenes-inmigracion  — cambiada 2026-12-24
 
 ## Tanda 115 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
@@ -168,6 +168,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-21 | 5 | Tanda 109 |
 | 2026-12-24 | 7 | Tanda 110 |
 | 2026-12-25 | 10 | Tanda 113 |
+| 2026-12-26 | 10 | Tanda 114 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
