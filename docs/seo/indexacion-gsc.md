@@ -16,8 +16,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 123 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
+## Tanda 123 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12; + portada con el I-693 pausado)
 
+- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-28 (I-693 temporalmente pausado en «¿Qué es…?»)
+- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-28 (I-693 temporarily paused in the about block)
 - [ ] https://www.nuevasaludlawndale.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-28
 - [ ] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-28
 - [ ] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-28
