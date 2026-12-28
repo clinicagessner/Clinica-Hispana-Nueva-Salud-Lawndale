@@ -4,6 +4,7 @@ import { getBlogPosts } from "@/lib/blog";
 import { getLocalizedService } from "@/lib/utils";
 import { SERVICE_CATEGORY_ORDER, getCategoryLabel } from "@/lib/service-categories";
 import es from "@/messages/es.json";
+import { I693_AVISO, I693_PAUSADO, I693_POST_SLUGS, I693_SERVICE_SLUGS } from "@/lib/pausas";
 import en from "@/messages/en.json";
 
 // llms.txt y llms-full.txt se generan desde los mismos datos que las páginas
@@ -13,6 +14,10 @@ import en from "@/messages/en.json";
 const base = SITE_CONFIG.baseUrl;
 const url = (path: string, locale: "es" | "en" = "es") => `${base}${locale === "en" ? "/en" : ""}${path}`;
 const byOrder = [...SERVICES].sort((a, b) => a.order - b.order);
+
+/** Coletilla del I-693 pausado: los asistentes de IA citan llms.txt tal cual. */
+const pausaEn = (slug: string, slugs: string[]) =>
+  I693_PAUSADO && slugs.includes(slug) ? " (temporarily paused until further notice)" : "";
 
 const faqPairs = (locale: "es" | "en") => {
   const f = (locale === "en" ? en : es).faq as Record<string, string>;
@@ -70,7 +75,7 @@ export function buildLlmsTxt(): string {
     lines.push(`### ${getCategoryLabel(cat, "en")} / ${getCategoryLabel(cat, "es")}`, "");
     for (const raw of group) {
       const s = getLocalizedService(raw, "en");
-      lines.push(`- ${s.title} — ${url(`/services/${raw.slug}`)}`);
+      lines.push(`- ${s.title}${pausaEn(raw.slug, I693_SERVICE_SLUGS)} — ${url(`/services/${raw.slug}`)}`);
     }
     lines.push("");
   }
@@ -92,7 +97,7 @@ export function buildLlmsTxt(): string {
   lines.push("", "Prices are shown on each promotion and may change without notice.", "");
   lines.push(`## Guides (${posts.length})`, "");
   for (const p of posts) {
-    lines.push(`- ${p.title} (updated ${p.dateModified ?? p.date}) — ${url(`/blog/${p.slug}`)}`);
+    lines.push(`- ${p.title}${pausaEn(p.slug, I693_POST_SLUGS)} (updated ${p.dateModified ?? p.date}) — ${url(`/blog/${p.slug}`)}`);
   }
   lines.push("");
   lines.push("## Pricing and insurance", "", "Self-pay only, with affordable direct prices; no insurance is required or billed. Cash, credit and debit cards accepted. Call for the current price of a specific service.", "");
@@ -126,7 +131,10 @@ export function buildLlmsFullTxt(): string {
   for (const raw of byOrder) {
     const s = getLocalizedService(raw, "es");
     const e = getLocalizedService(raw, "en");
-    lines.push(`## ${s.title} / ${e.title}`, "", s.description, "", e.description, "");
+    lines.push(`## ${s.title} / ${e.title}`, "");
+    if (I693_PAUSADO && I693_SERVICE_SLUGS.includes(raw.slug))
+      lines.push(`${I693_AVISO.es.label}: ${I693_AVISO.es.text}`, `${I693_AVISO.en.label}: ${I693_AVISO.en.text}`, "");
+    lines.push(s.description, "", e.description, "");
     if (raw.features?.length) {
       lines.push("Incluye / Includes:");
       raw.features.forEach((f, i) => lines.push(`- ${f}${raw.featuresEn?.[i] ? ` / ${raw.featuresEn[i]}` : ""}`));
@@ -170,7 +178,10 @@ export function buildLlmsFullTxt(): string {
   lines.push(`## Guías del blog / Blog guides (${postsEs.length})`, "");
   for (const p of postsEs) {
     const pe = postsEn.find((x) => x.slug === p.slug);
-    lines.push(`### ${p.title}${pe ? ` / ${pe.title}` : ""}`, "", p.description, "");
+    lines.push(`### ${p.title}${pe ? ` / ${pe.title}` : ""}`, "");
+    if (I693_PAUSADO && I693_POST_SLUGS.includes(p.slug))
+      lines.push(`${I693_AVISO.es.label}: ${I693_AVISO.es.text} / ${I693_AVISO.en.label}: ${I693_AVISO.en.text}`, "");
+    lines.push(p.description, "");
     if (pe) lines.push(pe.description, "");
     lines.push(`Published: ${p.date} | Updated: ${p.dateModified ?? p.date} | Author: ${p.author}`, `URL: ${url(`/blog/${p.slug}`)}${pe ? ` | English: ${url(`/blog/${p.slug}`, "en")}` : ""}`, "");
   }
