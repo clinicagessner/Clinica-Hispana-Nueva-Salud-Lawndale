@@ -3,7 +3,7 @@ slug: "guia-examen-medico-inmigracion-i693-houston"
 title: "Guía Completa: Examen Médico de Inmigración I-693 en Houston"
 description: "Examen médico I-693 para Green Card en Houston TX: requisitos, vacunas, costos y qué esperar con un Civil Surgeon autorizado por USCIS."
 date: "2026-03-18"
-dateModified: "2026-10-25"
+dateModified: "2026-12-28"
 author: "Equipo Médico de Clínica Hispana Nueva Salud Lawndale"
 image: "/images/blog/i693.webp"
 featured: false
@@ -27,7 +27,7 @@ El Formulario I-693, conocido como "Report of Medical Examination and Vaccinatio
 
 ## ¿Quién Puede Realizar el Examen I-693?
 
-Solo médicos autorizados como **Civil Surgeons** por USCIS pueden realizar este examen. En [Clínica Hispana Nueva Salud Lawndale](/services/examenes-inmigracion), contamos con Civil Surgeons certificados que realizan estos exámenes diariamente en Houston.
+Solo médicos autorizados como **Civil Surgeons** por USCIS pueden realizar este examen. En [Clínica Hispana Nueva Salud Lawndale](/services/examenes-inmigracion), el examen lo hace un Civil Surgeon designado por USCIS; ahora mismo este servicio está temporalmente pausado hasta nuevo aviso.
 
 ## ¿Qué Incluye el Examen Médico de Inmigración?
 
@@ -142,7 +142,7 @@ Si su formulario fue rechazado, contáctenos. Podemos ayudarle a entender el mot
 
 ## ¿Por Qué Elegir Clínica Hispana Nueva Salud Lawndale?
 
-- **Civil Surgeons certificados** con experiencia
+- **Civil Surgeon designado por USCIS**
 - **Atención 100% en español**
 - **Resultados rápidos** y sobre sellado en cuanto están completos
 - **Precios competitivos** y transparentes
