@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 123 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12; + portada con el I-693 pausado)  📨 ENVIADA 28/12/2026
+## Tanda 123 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12; + portada con el I-693 pausado)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-28 (I-693 temporalmente pausado en «¿Qué es…?»)
-- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-28 (I-693 temporarily paused in the about block)
-- [ ] https://www.nuevasaludlawndale.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/services/infecciones-urinarias  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/services/sueros-vitaminados  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-28 (I-693 temporalmente pausado en «¿Qué es…?»)
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-28 (I-693 temporarily paused in the about block)
+- [x] https://www.nuevasaludlawndale.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/infecciones-urinarias  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/sueros-vitaminados  — cambiada 2026-12-28
 
 ## Tanda 124 — cambios del 2026-12-28 (guía I-693: Civil Surgeon designado y servicio pausado)
 
@@ -158,6 +158,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-25 | 10 | Tanda 113 |
 | 2026-12-26 | 10 | Tanda 114 |
 | 2026-12-27 | 10 | Tanda 115 |
+| 2026-12-28 | 10 | Tanda 123 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
