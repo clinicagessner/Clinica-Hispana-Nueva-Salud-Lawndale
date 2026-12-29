@@ -9,32 +9,16 @@ Acceso directo (la cuenta está en el índice `/u/2/` de este Chrome):
 Proceso: **Inspección de URLs** → pegar la URL → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-28; URL Inspection API, datos de hoy 2026-12-28):** 59 de 114 URLs del sitemap indexadas · 55 sin indexar (36 descubierta sin indexar · 16 desconocida · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-29; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 59 de 114 URLs del sitemap indexadas · 55 sin indexar (36 descubierta sin indexar · 16 desconocida · 3 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 44 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
+11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 123 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12; + portada con el I-693 pausado)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
-
-- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-28 (I-693 temporalmente pausado en «¿Qué es…?»)
-- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-28 (I-693 temporarily paused in the about block)
-- [x] https://www.nuevasaludlawndale.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/services/infecciones-urinarias  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/services/sueros-vitaminados  — cambiada 2026-12-28
-
-## Tanda 124 — cambios del 2026-12-28 (guía I-693: Civil Surgeon designado y servicio pausado)
+## Tanda 124 — cambios del 2026-12-28 (guía I-693: Civil Surgeon designado y servicio pausado)  📨 ENVIADA 29/12/2026
 
 - [ ] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
-
-## Tanda 125
-
 - [ ] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
@@ -44,6 +28,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+
+## Tanda 125
+
 - [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 
 ## Tanda 126
@@ -846,3 +833,16 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 - [x] https://www.nuevasaludlawndale.com/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — cambiada 2026-12-24 · sin datos de inspección · 0 impr.
 - [x] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
 - [x] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+
+## Tanda 123 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12; + portada con el I-693 pausado)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-28 (I-693 temporalmente pausado en «¿Qué es…?»)
+- [x] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-28 (I-693 temporarily paused in the about block)
+- [x] https://www.nuevasaludlawndale.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/en/services/prueba-strep  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/anticonceptivos  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/cirugias-menores  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/infecciones-urinarias  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/sueros-vitaminados  — cambiada 2026-12-28
