@@ -30,7 +30,10 @@ export async function sendContactEmail(
     SERVICES.find((s) => s.id === servicio)?.title || servicio;
 
   try {
-    await resend.emails.send({
+    // Resend no lanza una excepción cuando rechaza un envío: devuelve
+    // `{ data: null, error }`. Sin mirar `error`, la persona veía «mensaje
+    // enviado» aunque el correo no hubiera salido.
+    const { error: sendError } = await resend.emails.send({
       from: "Nuevo cliente desde website <noreply@nuevasaludlawndale.com>",
       to: [CONTACT_INFO.email],
       replyTo: email || undefined,
@@ -105,6 +108,12 @@ export async function sendContactEmail(
         </html>
       `,
     });
+
+    if (sendError) {
+      // Solo el nombre y el mensaje del error: nunca los datos de la persona.
+      console.error("Resend rechazó el envío:", sendError.name, sendError.message);
+      return { success: false, error: "Error al enviar el correo" };
+    }
 
     // Send Meta CAPI Lead event (server-side, non-blocking)
     if (options?.eventID) {
