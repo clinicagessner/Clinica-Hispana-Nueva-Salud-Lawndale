@@ -111,6 +111,7 @@
       "servicePlaceholder": "Select a service",
       "message": "Message (optional)",
       "messagePlaceholder": "How can we help you?",
+      "sensitiveNote": "Do not share sensitive medical information here. For specific health matters, call us at (832) 530-4188.",
       "submit": "Send Message",
       "submitting": "Sending...",
       "success": "Message sent! We'll contact you soon.",
