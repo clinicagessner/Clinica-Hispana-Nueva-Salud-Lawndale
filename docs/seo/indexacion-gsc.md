@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 124 — cambios del 2026-12-28 (guía I-693: Civil Surgeon designado y servicio pausado)  📨 ENVIADA 30/12/2026
+## Tanda 124 — cambios del 2026-12-28 (guía I-693: Civil Surgeon designado y servicio pausado)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
-- [ ] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
 
 ## Tanda 125
 
@@ -143,6 +143,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-26 | 10 | Tanda 114 |
 | 2026-12-27 | 10 | Tanda 115 |
 | 2026-12-28 | 10 | Tanda 123 |
+| 2026-12-30 | 10 | Tanda 124 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
