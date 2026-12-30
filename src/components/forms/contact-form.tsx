@@ -198,7 +198,7 @@ export function ContactForm() {
           <p className="text-sm text-destructive">{errors.mensaje.message}</p>
         )}
         <p className="text-xs text-slate-muted leading-snug">
-          No comparta información médica delicada aquí. Para temas de salud específicos, llámenos al (832) 530-4188.
+          {t("sensitiveNote")}
         </p>
       </div>
 
