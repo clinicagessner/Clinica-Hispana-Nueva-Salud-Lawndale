@@ -16,18 +16,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 20 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 125  📨 ENVIADA 31/12/2026
+## Tanda 125  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.nuevasaludlawndale.com/blog/hipotermia-congelacion-trabajar-dormir-frio-east-end  — post nuevo 2026-12-31 (blog semanal)
-- [ ] https://www.nuevasaludlawndale.com/en/blog/hipotermia-congelacion-trabajar-dormir-frio-east-end  — post nuevo 2026-12-31 (blog semanal)
-- [ ] https://www.nuevasaludlawndale.com  — cambiada 2026-12-30 · rastreada 2026-12-25 · indexada · pedida 2026-12-28 · 2039 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-18 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/blog/hipotermia-congelacion-trabajar-dormir-frio-east-end  — post nuevo 2026-12-31 (blog semanal)
+- [x] https://www.nuevasaludlawndale.com/en/blog/hipotermia-congelacion-trabajar-dormir-frio-east-end  — post nuevo 2026-12-31 (blog semanal)
+- [x] https://www.nuevasaludlawndale.com  — cambiada 2026-12-30 · rastreada 2026-12-25 · indexada · pedida 2026-12-28 · 2039 impr.
+- [x] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/prueba-strep  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-18 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
 ## Tanda 129 — cambios del 2026-12-31 (devueltas de la tanda enviada el 31/12 para dejar sitio al post nuevo)
 
 - [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-12-31
@@ -137,6 +137,7 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 | 2026-12-27 | 10 | Tanda 115 |
 | 2026-12-28 | 10 | Tanda 123 |
 | 2026-12-30 | 10 | Tanda 124 |
+| 2026-12-31 | 10 | Tanda 125 |
 
 | 2026-09-25 | 10 | Tanda 3 |
 
