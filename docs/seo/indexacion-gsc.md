@@ -9,28 +9,16 @@ Acceso directo (la cuenta está en el índice `/u/2/` de este Chrome):
 Proceso: **Inspección de URLs** → pegar la URL → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-30; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 59 de 114 URLs del sitemap indexadas · 55 sin indexar (36 descubierta sin indexar · 16 desconocida · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-31; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 59 de 114 URLs del sitemap indexadas · 55 sin indexar (36 descubierta sin indexar · 16 desconocida · 3 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 35 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 37 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
+20 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 124 — cambios del 2026-12-28 (guía I-693: Civil Surgeon designado y servicio pausado)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
+## Tanda 125  📨 ENVIADA 31/12/2026
 
-- [x] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
-- [x] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
-- [x] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-
-## Tanda 125
-
+- [ ] https://www.nuevasaludlawndale.com  — cambiada 2026-12-30 · rastreada 2026-12-25 · indexada · pedida 2026-12-28 · 2039 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
@@ -40,10 +28,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
 
 ## Tanda 126
 
+- [ ] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-30 · rastreada 2026-12-27 · indexada · pedida 2026-12-28 · 374 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — cambiada 2026-12-24 · desconocida · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
@@ -52,11 +41,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-16 · rastreada sin indexar · pedida 2026-12-23 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
 
 ## Tanda 127
 
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-15 · 0 impr.
@@ -65,11 +54,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/en/services/ginecologia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-15 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · desconocida · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · desconocida · pedida 2026-12-15 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-10 · 0 impr.
 
 ## Tanda 128
 
+- [ ] https://www.nuevasaludlawndale.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · desconocida · pedida 2026-12-15 · 0 impr.
+- [ ] https://www.nuevasaludlawndale.com/en/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-15 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-15 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-15 · 0 impr.
@@ -844,3 +833,16 @@ Ya indexadas, **no volver a pedirlas**: `/` · `/en` · `/walk-in` · `/en/walk-
 - [x] https://www.nuevasaludlawndale.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-28
 - [x] https://www.nuevasaludlawndale.com/services/infecciones-urinarias  — cambiada 2026-12-28
 - [x] https://www.nuevasaludlawndale.com/services/sueros-vitaminados  — cambiada 2026-12-28
+
+## Tanda 124 — cambios del 2026-12-28 (guía I-693: Civil Surgeon designado y servicio pausado)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
+
+- [x] https://www.nuevasaludlawndale.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-28
+- [x] https://www.nuevasaludlawndale.com/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examen-heces  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/examenes-sangre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
+- [x] https://www.nuevasaludlawndale.com/services/extraccion-implantes  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
