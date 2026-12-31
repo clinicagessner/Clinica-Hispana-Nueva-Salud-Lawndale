@@ -18,6 +18,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 125  📨 ENVIADA 31/12/2026
 
+- [ ] https://www.nuevasaludlawndale.com/blog/hipotermia-congelacion-trabajar-dormir-frio-east-end  — post nuevo 2026-12-31 (blog semanal)
+- [ ] https://www.nuevasaludlawndale.com/en/blog/hipotermia-congelacion-trabajar-dormir-frio-east-end  — post nuevo 2026-12-31 (blog semanal)
 - [ ] https://www.nuevasaludlawndale.com  — cambiada 2026-12-30 · rastreada 2026-12-25 · indexada · pedida 2026-12-28 · 2039 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/ginecologia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
@@ -26,8 +28,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-18 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
+## Tanda 129 — cambios del 2026-12-31 (devueltas de la tanda enviada el 31/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-12-31
+- [ ] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-12-31
 
 ## Tanda 126
 
