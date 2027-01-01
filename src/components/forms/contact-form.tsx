@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useLocale, useTranslations } from "next-intl";
@@ -32,6 +32,14 @@ export function ContactForm() {
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error" | "invalid"
   >("idle");
+
+  // El aviso de éxito o error se borra a los 5 s. Al cambiar de estado (otro
+  // envío) o desmontar, se cancela para que no borre el aviso siguiente.
+  useEffect(() => {
+    if (status !== "success" && status !== "error") return;
+    const id = setTimeout(() => setStatus("idle"), 5000);
+    return () => clearTimeout(id);
+  }, [status]);
 
   // Se dispara cuando el usuario intenta enviar con campos inválidos.
   const onInvalid = () => {
@@ -75,14 +83,11 @@ export function ContactForm() {
         trackEvent("formulario", { form_name: "contacto" });
         setStatus("success");
         reset();
-        setTimeout(() => setStatus("idle"), 5000);
       } else {
         setStatus("error");
-        setTimeout(() => setStatus("idle"), 5000);
       }
     } catch {
       setStatus("error");
-      setTimeout(() => setStatus("idle"), 5000);
     }
   };
 
