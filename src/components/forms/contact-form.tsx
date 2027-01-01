@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useLocale, useTranslations } from "next-intl";
@@ -32,6 +32,14 @@ export function ContactForm() {
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error" | "invalid"
   >("idle");
+
+  // El aviso de éxito o error se borra a los 5 s. Al cambiar de estado (otro
+  // envío) o desmontar, se cancela para que no borre el aviso siguiente.
+  useEffect(() => {
+    if (status !== "success" && status !== "error") return;
+    const id = setTimeout(() => setStatus("idle"), 5000);
+    return () => clearTimeout(id);
+  }, [status]);
 
   // Se dispara cuando el usuario intenta enviar con campos inválidos.
   const onInvalid = () => {
@@ -75,14 +83,11 @@ export function ContactForm() {
         trackEvent("formulario", { form_name: "contacto" });
         setStatus("success");
         reset();
-        setTimeout(() => setStatus("idle"), 5000);
       } else {
         setStatus("error");
-        setTimeout(() => setStatus("idle"), 5000);
       }
     } catch {
       setStatus("error");
-      setTimeout(() => setStatus("idle"), 5000);
     }
   };
 
@@ -163,7 +168,13 @@ export function ContactForm() {
             <Select value={field.value} onValueChange={field.onChange}>
               <SelectTrigger
                 id="servicio"
-                onBlur={field.onBlur}
+                // Safari táctil quita el foco al volver a tocar el campo; Radix ya lo
+                // enfoca al abrir, así que se evita ese salto.
+                onMouseDown={(e) => e.preventDefault()}
+                // Al abrir la lista, el foco pasa a ella: eso no es salir del campo.
+                onBlur={(e) => {
+                  if (e.currentTarget.dataset.state !== "open") field.onBlur();
+                }}
                 aria-invalid={!!errors.servicio}
                 className={errors.servicio ? "border-destructive" : ""}
               >
