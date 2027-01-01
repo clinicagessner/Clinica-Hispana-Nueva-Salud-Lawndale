@@ -33,10 +33,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.nuevasaludlawndale.com/services/ultrasonido  — cambiada 2026-12-31
 - [ ] https://www.nuevasaludlawndale.com/services/unas-encarnadas  — cambiada 2026-12-31
 
+## Tanda 130 — cambios del 2026-12-31 (descripción de portada: I-693 en pausa)
+
+- [ ] https://www.nuevasaludlawndale.com/  — cambiada 2026-12-31
+- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-31
+
 ## Tanda 126
 
 - [ ] https://www.nuevasaludlawndale.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
-- [ ] https://www.nuevasaludlawndale.com/en  — cambiada 2026-12-30 · rastreada 2026-12-27 · indexada · pedida 2026-12-28 · 374 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/blog/dolor-articulaciones-frio-artritis-gota-desgaste  — cambiada 2026-12-24 · desconocida · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.nuevasaludlawndale.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-20 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
