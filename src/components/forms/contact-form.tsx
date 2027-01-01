@@ -168,7 +168,13 @@ export function ContactForm() {
             <Select value={field.value} onValueChange={field.onChange}>
               <SelectTrigger
                 id="servicio"
-                onBlur={field.onBlur}
+                // Safari táctil quita el foco al volver a tocar el campo; Radix ya lo
+                // enfoca al abrir, así que se evita ese salto.
+                onMouseDown={(e) => e.preventDefault()}
+                // Al abrir la lista, el foco pasa a ella: eso no es salir del campo.
+                onBlur={(e) => {
+                  if (e.currentTarget.dataset.state !== "open") field.onBlur();
+                }}
                 aria-invalid={!!errors.servicio}
                 className={errors.servicio ? "border-destructive" : ""}
               >
